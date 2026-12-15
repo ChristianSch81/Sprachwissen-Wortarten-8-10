@@ -77,6 +77,42 @@ Weitere Vorgaben:
 - Überschriftenhierarchie semantisch korrekt mit `h1`, `h2`, `h3`
 - Keine übermäßigen Rundungen, Glaseffekte oder dekorativen Animationen
 
+## Merktafel-Layout für HTML-Lernpakete
+
+Das Merktafel-Layout ist der aktuelle Standard für die Erklärungsteile bestehender und neuer HTML-Lernpakete. Referenz sind die Pakete „Wortarten“ und „Satzglieder“ im Projekt Sprachwissen.
+
+Grundregeln:
+
+- Erklärungen und Beispiele als textbasierte Merktafel im HTML aufbauen; keine webp-Infografik und kein eingebettetes PDF als Ersatz für die Tafel.
+- Bestehende fachliche Inhalte, Aufgaben, Fortschrittslogik und Speicherschlüssel unverändert lassen; nur die Darstellung umstellen.
+- Ruhiges ASW-Editorial: Serifen-Überschriften, Infoboxen, 1-px-Linien, rote Akzente, keine dekorativen Karten in der Tafel.
+- Masthead mit ASW- und DiLer-Logo, Thema und kurzem Lernziel; darunter Übersichtstabelle, Detailspalten, Tipp und Merksatz.
+- Inhalte aus Originalgrafiken bzw. PDFs wortgetreu übernehmen; fehlende Inhalte aus den Themenfeldern ergänzen, nichts erfinden.
+- Jede Tafel muss im Druck genau eine A4-Seite (210 × 297 mm) ergeben; am Bildschirm responsiv bleiben.
+- Startseite: HTML-Miniaturen statt Bildvorschauen; Kartenüberschrift in dunkler ASW-Farbe; KI-Hinweis auf Startseite und Paketseiten.
+- Keine Fontdateien oder externen Schriftdienste; Systemfont-Stacks genügen.
+
+Vorgehen bei der Neuanpassung:
+
+1. Bestand aufnehmen: `AGENTS.md`, Startseite, Paketseite, Themen-IDs und Renderer lesen; vorhandene Inhalte und Aufgabenlogik sichern.
+2. Inhalte extrahieren: Grafiken/PDFs transkribieren, mit den vorhandenen Themenfeldern abgleichen, Sicherungskopie anlegen.
+3. Tafelbasis ergänzen: gemeinsame Dateien (`docs/assets/lern-tafeln.js`, `lern-tafeln.css`, `asw-lernseite.css` bzw. Projektäquivalent) nutzen; neue Einträge in `editorial` mit Themen-ID als Schlüssel; `editorialHeaderFree` und `partnerLogo` verwenden; jede Tafel braucht eindeutige IDs und `data-lern-tafel`.
+4. Paketseite umstellen: gemeinsame CSS einbinden, `renderTopic` auf Tafel umstellen, `image`-/`fileType`-Felder entfernen, mobilen `navToggle` und `ki-hinweis` ergänzen; Testfarben über die paketspezifische Test-ID überschreiben.
+5. Startseite umstellen: Bildvorschauen durch HTML-Miniaturen ersetzen; alle Themen müssen hineinpassen; Linkfarben korrigieren.
+6. Alte Assets entfernen: vorher im gesamten `docs`-Baum prüfen; erst dann webp/pdf löschen. Logos, gemeinsame CSS/JS und Podcasts bleiben.
+7. Prüfen: JS-Syntax, Browserlauf aller Themen (keine Fehler, doppelten IDs oder Grafikreste), Breiten 1440/1024/768/375 px, Funktionstest, Druck-PDF je Tafel (1 Seite A4, 595 × 842 pt) mit Sichtprüfung, Dateigröße, Root-/docs-Gleichheit und `docs.zip`.
+8. Veröffentlichen: Arbeits- und `docs`-Fassung committen/pushen, GitHub-Pages-Build und Live-Seite prüfen, GoodSync analyze → sync → analyze mit MD5-Abgleich.
+
+Typische Fallstricke:
+
+- Cache-Buster `?v=...` beim Testen verwenden.
+- Alte `@media print`-Regeln und `break-inside: avoid` können Tafeln auf zwei Seiten schieben; für lange Tafeln gezielte Druckregeln pro `data-lern-tafel` ergänzen.
+- Jedes Paket hat eigene Test-IDs und alte CSS-Klassen; Farbregeln nicht nur für ein Paket schreiben.
+- `#currentPath` auf der roten Leiste und Kartenüberschriften in Links explizit einfärben.
+- Vor dem Löschen von Altdateien alle Referenzen prüfen; die Git-Historie bewahrt die Altfassungen.
+
+Details und die vollständige Sprachwissen-Referenz stehen in der Obsidian-Notiz `02 Wissen/HTML-Lernpakete – Merktafel-Layout.md`.
+
 ## Start- und Paketauswahlseite
 
 Die Startseite erhält:
