@@ -206,6 +206,47 @@
       object-fit: contain;
     }
 
+    .card-preview-typo {
+      padding: 18px 12px 14px;
+      overflow: hidden;
+      border-color: #d8cbd0;
+      background: #fbf7f5;
+      box-shadow: none;
+      text-align: left;
+    }
+
+    .card-preview-typo p { margin: 0; color: var(--ink); }
+
+    .card-preview-typo .preview-kicker {
+      color: var(--accent);
+      font-size: .62rem;
+      font-weight: 600;
+      letter-spacing: .02em;
+    }
+
+    .card-preview-typo .preview-title {
+      margin-top: .18em;
+      color: var(--ink);
+      font: 700 1.02rem/1.05 Georgia, "Times New Roman", serif;
+      letter-spacing: -.02em;
+    }
+
+    .card-preview-typo .preview-list {
+      margin: .65rem 0 0;
+      padding: 0;
+      border-top: 1px solid #d8cbd0;
+      list-style: none;
+    }
+
+    .card-preview-typo .preview-list li {
+      margin: 0;
+      padding: .17rem 0;
+      border-bottom: 1px solid #e6dde0;
+      color: #4d4642;
+      font-size: .57rem;
+      line-height: 1.22;
+    }
+
     .card::before {
       position: absolute;
       inset: 0 0 auto;
@@ -238,6 +279,9 @@
       margin: 22px 0 8px;
       font-size: 1.75rem;
     }
+
+    .card h2 { color: var(--ink); }
+    .card:hover h2, .card:focus-visible h2 { color: var(--accent-dark); }
 
     .card p {
       margin: 0;
@@ -652,6 +696,11 @@
         margin: 20px 0 0;
         order: 2;
       }
+      .card-preview-typo .preview-list {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        column-gap: 18px;
+      }
       .card h2 { order: 1; }
       .card p { order: 3; }
       .card .open { order: 4; }
@@ -703,7 +752,13 @@
     <section class="cards" aria-label="Themenauswahl">
       <a class="card" href="Wortarten-html/index.html">
         <span class="number" aria-hidden="true">I</span>
-        <img class="card-preview" src="Wortarten-html/assets/wortarten-im-ueberblick.webp" alt="Übersicht zu den Wortarten">
+        <div class="card-preview card-preview-typo" aria-hidden="true">
+          <p class="preview-kicker">Merktafel</p>
+          <p class="preview-title">Wortarten</p>
+          <ul class="preview-list">
+            <li>Nomen</li><li>Verben</li><li>Adjektive</li><li>Pronomen</li><li>Adverbien</li><li>Numerale</li><li>Präpositionen</li><li>Konjunktionen</li><li>Interjektionen</li>
+          </ul>
+        </div>
         <h2>Wortarten</h2>
         <p>Nomen, Verben, Adjektive, Pronomen und weitere Wortarten kennenlernen und sicher bestimmen.</p>
         <span class="open">Lernpaket öffnen</span>
@@ -711,7 +766,13 @@
 
       <a class="card" href="satzglieder-html/index.html">
         <span class="number" aria-hidden="true">II</span>
-        <img class="card-preview" src="satzglieder-html/assets/uebersicht-satzglieder.webp" alt="Übersicht zu Satzgliedern und Satzarten">
+        <div class="card-preview card-preview-typo" aria-hidden="true">
+          <p class="preview-kicker">Merktafel</p>
+          <p class="preview-title">Satzglieder</p>
+          <ul class="preview-list">
+            <li>Subjekt</li><li>Prädikat</li><li>Objekte</li><li>Adverbiale Bestimmungen</li><li>Attribute</li><li>Hauptsatz</li><li>Nebensatz</li><li>Satzreihe</li><li>Satzgefüge</li><li>Infinitivgruppe</li><li>Partizipialgruppe</li><li>Feldermodell</li>
+          </ul>
+        </div>
         <h2>Satzglieder</h2>
         <p>Subjekt, Prädikat, Objekte, adverbiale Bestimmungen sowie Satzarten und Satzbau untersuchen.</p>
         <span class="open">Lernpaket öffnen</span>

@@ -1204,13 +1204,17 @@
       border-color: #d6d6d6 !important;
     }
 </style>
+  <link rel="stylesheet" href="../assets/lern-tafeln.css">
+  <link rel="stylesheet" href="../assets/asw-lernseite.css">
+  <script src="../assets/lern-tafeln.js"></script>
 </head>
 <body>
   <div class="app">
     <aside class="side" aria-label="Themennavigation">
       <section class="brand">
-        <h1>Deutsch Sprachwissen I (Wortarten) 8/9/10</h1>
-        <p>Grammatik-Lernpaket für Lernpartnerinnen und Lernpartner</p>
+        <p class="brand-kicker">Deutsch · Sprachwissen I</p>
+        <h1>Wortarten</h1>
+        <p class="brand-sub">8 / 9 / 10 · Grammatik-Lernpaket</p>
       </section>
 
       <section class="progress-box" aria-label="Fortschritt">
@@ -1223,6 +1227,7 @@
         <button class="reset-progress-button" id="resetProgressBtn" type="button">Fortschritt zurücksetzen</button>
       </section>
 
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="topicNav">Themen anzeigen</button>
       <nav id="topicNav"></nav>
     </aside>
 
@@ -1233,10 +1238,14 @@
           <span class="subject-label">Deutsch Sprachwissen I (Wortarten) 8/9/10</span>
         </div>
         <div class="actions">
-          <a href="https://asw-wutoeschingen.de" target="_blank" rel="noopener noreferrer" aria-label="Website der Alemannenschule Wutöschingen öffnen">
-            <img class="school-logo" src="assets/asw-logo.png" alt="Alemannenschule Wutöschingen Logo">
-          </a>
-          <img class="grammar-icon" src="assets/grammatik-icon.png" alt="Grammatik-Icon: Subjekt Prädikat Objekt">
+          <div class="logo-row">
+            <a class="logo-chip" href="https://asw-wutoeschingen.de" target="_blank" rel="noopener noreferrer" aria-label="Website der Alemannenschule Wutöschingen öffnen">
+              <img class="school-logo" src="assets/asw-logo.png" alt="Alemannenschule Wutöschingen">
+            </a>
+            <a class="logo-chip logo-chip-diler" href="https://www.digitale-lernumgebung.de/" target="_blank" rel="noopener noreferrer" aria-label="DiLer – Digitale Lernumgebung öffnen">
+              <img class="diler-logo" src="assets/diler-logo.png" alt="DiLer – Digitale Lernumgebung">
+            </a>
+          </div>
           <a class="action" id="overviewBtn" href="../index.html">Überblick</a>
           <button class="action primary" id="completeBtn" type="button">Ich habe das Thema verstanden</button>
         </div>
@@ -1245,23 +1254,45 @@
       <div class="content">
         <section class="overview-band" id="overview">
           <div class="overview-copy">
+            <p class="overview-kicker">Deutsch · Sprachwissen I · 8 / 9 / 10</p>
             <h2>Wortarten, Verbformen und Nomen sicher bestimmen</h2>
-            <p>Diese Lernumgebung führt Schritt für Schritt durch die wichtigsten Grundlagen. Jede Einheit verbindet eine Infografik, kurze Erklärungen, Beispiele und einen Mini-Check.</p>
-            <div class="chapter-strip">
-              <div class="chapter-chip" data-icon="1">Wortarten<span>erkennen und unterscheiden</span></div>
-              <div class="chapter-chip" data-icon="2">Verben<span>genauer betrachten</span></div>
-              <div class="chapter-chip" data-icon="3">Nomen und Nomengruppen<span>bestimmen</span></div>
-              <div class="chapter-chip" data-icon="4">Teste dein Wissen<span>Wissen im Abschlusstest überprüfen</span></div>
-            </div>
-            <div class="overview-icons" aria-label="Schnelle Orientierung">
-              <div class="overview-icon-tile"><strong>N</strong><span>Nomen</span></div>
-              <div class="overview-icon-tile"><strong>V</strong><span>Verben</span></div>
-              <div class="overview-icon-tile"><strong>A</strong><span>Adjektive</span></div>
-              <div class="overview-icon-tile"><strong>Z</strong><span>Zeitformen</span></div>
-              <div class="overview-icon-tile"><strong>F</strong><span>Fälle</span></div>
-            </div>
+            <p class="overview-lead">Diese Lernumgebung führt Schritt für Schritt durch die wichtigsten Grundlagen. Jede Einheit verbindet eine Merktafel, kurze Erklärungen, Beispiele und einen Mini-Check.</p>
           </div>
-          <img class="overview-img" src="assets/wortarten-im-ueberblick.webp" alt="Übersicht über die Grammatik-Kapitel">
+
+          <ol class="chapter-register" aria-label="Kapitelübersicht">
+            <li>
+              <span class="chapter-number" aria-hidden="true">01</span>
+              <div>
+                <h3>Wortarten</h3>
+                <p>erkennen und unterscheiden</p>
+                <p class="chapter-topics">Nomen, Verben, Adjektive, Pronomen, Adverbien, Numerale, Präpositionen, Konjunktionen und Subjunktionen, Interjektionen</p>
+              </div>
+            </li>
+            <li>
+              <span class="chapter-number" aria-hidden="true">02</span>
+              <div>
+                <h3>Verben</h3>
+                <p>genauer betrachten</p>
+                <p class="chapter-topics">Konjugation, Zeitformen, Modus, Aktiv und Passiv</p>
+              </div>
+            </li>
+            <li>
+              <span class="chapter-number" aria-hidden="true">03</span>
+              <div>
+                <h3>Nomen und Nomengruppen</h3>
+                <p>bestimmen</p>
+                <p class="chapter-topics">Kasus, Genus, Numerus, Deklination</p>
+              </div>
+            </li>
+            <li>
+              <span class="chapter-number" aria-hidden="true">04</span>
+              <div>
+                <h3>Teste dein Wissen</h3>
+                <p>Wissen im Abschlusstest überprüfen</p>
+              </div>
+            </li>
+          </ol>
+
           <section class="learning-goals" aria-labelledby="learningGoalsTitle">
             <h3 id="learningGoalsTitle">Teillernziele</h3>
             <ul>
@@ -1282,6 +1313,7 @@
         <section class="topic-layout" id="topicArea" aria-live="polite"></section>
 
         <p class="footer-note">Die Video-Schaltfläche führt direkt zu den ivi-education-Videos zum Thema Wortarten.</p>
+        <p class="ki-hinweis"><strong>Hinweis:</strong> Die Inhalte dieses Lernpakets wurden mit Unterstützung von Künstlicher Intelligenz (KI) erstellt und redaktionell überprüft.</p>
 
         <section id="wortartenQuiz60" style="display: none;">
           <style>
@@ -2314,7 +2346,6 @@
         id: "nomen",
         chapter: "wortarten",
         title: "Nomen",
-        image: "assets/nomen.webp",
         contextStory: `<p>Der <span class="w" data-type="nomen" onclick="this.classList.toggle('active')"><strong>Schüler</strong><span class="anno">Nomen: Person</span></span> öffnet die <span class="w" data-type="nomen" onclick="this.classList.toggle('active')"><strong>Tür</strong><span class="anno">Nomen: Ding</span></span>. Er sieht seine <span class="w" data-type="nomen" onclick="this.classList.toggle('active')"><strong>Lehrerin</strong><span class="anno">Nomen: Person</span></span>. In der <span class="w" data-type="nomen" onclick="this.classList.toggle('active')"><strong>Tasche</strong><span class="anno">Nomen: Ding</span></span> ist ein <span class="w" data-type="nomen" onclick="this.classList.toggle('active')"><strong>Buch</strong><span class="anno">Nomen: Ding</span></span>. <span class="w" data-type="nomen" onclick="this.classList.toggle('active')"><strong>Freude</strong><span class="anno">Nomen: Gefühl</span></span> macht das <span class="w" data-type="nomen" onclick="this.classList.toggle('active')"><strong>Lernen</strong><span class="anno">Nominalisierung</span></span>.</p>`,
         definition: "Nomen nennt man auch Namenwörter oder Hauptwörter. Sie bezeichnen Menschen, Tiere, Dinge, Orte, Gefühle, Gedanken oder Eigennamen. Im Deutschen werden Nomen großgeschrieben und können meist mit einem Artikel verbunden werden. Außerdem kann man sie nach Kasus, Genus und Numerus bestimmen.",
         easy: "Ein Artikel wie der, die oder das kann oft vor einem Nomen stehen. Nomen schreibt man immer groß.",
@@ -2341,7 +2372,6 @@
         id: "verben",
         chapter: "wortarten",
         title: "Verben",
-        image: "assets/verben.webp",
         contextStory: `<p><span class="w" data-type="verb" onclick="this.classList.toggle('active')"><strong>Mia schreibt</strong><span class="anno">Verb: Handlung</span></span> einen Brief. Sie <span class="w" data-type="verb" onclick="this.classList.toggle('active')"><strong>hat</strong><span class="anno">Hilfsverb</span></span> das Papier schon <span class="w" data-type="verb" onclick="this.classList.toggle('active')"><strong>besorgt</strong><span class="anno">Vollverb (Partizip)</span></span> und <span class="w" data-type="verb" onclick="this.classList.toggle('active')"><strong>kann</strong><span class="anno">Modalverb</span></span> ihn heute <span class="w" data-type="verb" onclick="this.classList.toggle('active')"><strong>abschicken</strong><span class="anno">Infinitiv</span></span>.</p>`,
         definition: "Verben nennt man auch Tätigkeitswörter oder Zeitwörter. Sie zeigen, was jemand tut, was geschieht oder in welchem Zustand sich jemand oder etwas befindet. Verben können ihre Form verändern. Diese Veränderung nennt man Konjugation. Dabei passen sie sich an Person, Numerus, Zeitform und Modus an.",
         easy: "Verben kann man oft mit ich, du, er, sie, es verbinden: ich laufe, du schreibst, er schläft.",
@@ -2371,7 +2401,6 @@
         id: "adjektive",
         chapter: "wortarten",
         title: "Adjektive",
-        image: "assets/adjektive.webp",
         contextStory: `<p>Der <span class="w" data-type="adj" onclick="this.classList.toggle('active')"><strong>neue</strong><span class="anno">Adjektivattribut</span></span> <span class="w" data-type="nomen" onclick="this.classList.toggle('active')"><strong>Schüler</strong></span> ist <span class="w" data-type="adj" onclick="this.classList.toggle('active')"><strong>freundlich</strong><span class="anno">prädikativ</span></span>. Er fährt ein <span class="w" data-type="adj" onclick="this.classList.toggle('active')"><strong>rotes</strong><span class="anno">Adjektivattribut</span></span> Fahrrad und fährt <span class="w" data-type="adj" onclick="this.classList.toggle('active')"><strong>schnell</strong><span class="anno">adverbial</span></span>.</p>`,
         definition: "Adjektive nennt man auch Eigenschaftswörter. Sie beschreiben genauer, wie jemand oder etwas ist. Sie können ein Nomen näher bestimmen, nach Verben wie „sein“ stehen oder eine Handlung genauer beschreiben. Viele Adjektive lassen sich steigern.",
         easy: "Du fragst oft: Wie ist jemand oder etwas? Adjektive können gesteigert werden: schön – schöner – am schönsten.",
@@ -2401,7 +2430,6 @@
         id: "pronomen",
         chapter: "wortarten",
         title: "Pronomen",
-        image: "assets/pronomen.webp",
         contextStory: `<p><span class="w" data-type="pron" onclick="this.classList.toggle('active')"><strong>Mia</strong><span class="anno">Eigenname</span></span> hat einen Hund. <span class="w" data-type="pron" onclick="this.classList.toggle('active')"><strong>Sie</strong><span class="anno">Personalpronomen (ersetzt Mia)</span></span> füttert <span class="w" data-type="pron" onclick="this.classList.toggle('active')"><strong>ihn</strong><span class="anno">Personalpronomen (ersetzt den Hund)</span></span> jeden Tag. <span class="w" data-type="pron" onclick="this.classList.toggle('active')"><strong>Ihr</strong><span class="anno">Possessivpronomen</span></span> Hund ist <span class="w" data-type="pron" onclick="this.classList.toggle('active')"><strong>sehr</strong><span class="anno">Adverb (nicht Pronomen)</span></span> süß.</p>`,
         definition: "Pronomen nennt man auch Fürwörter. Sie können Nomen ersetzen oder begleiten und helfen dabei, Wiederholungen zu vermeiden. Pronomen passen sich häufig an Person, Numerus, Kasus und manchmal auch an das Genus an. Es gibt verschiedene Arten von Pronomen, zum Beispiel Personalpronomen, Possessivpronomen oder Reflexivpronomen.",
         easy: "Aus 'Mia liest. Mia läuft.' kannst du 'Mia liest. Sie läuft.' machen. Sie steht dann für Mia.",
@@ -2428,7 +2456,6 @@
         id: "adverbien",
         chapter: "wortarten",
         title: "Adverbien",
-        image: "assets/adverbien.webp",
         contextStory: `<p><span class="w" data-type="adv" onclick="this.classList.toggle('active')"><strong>Heute</strong><span class="anno">Temporaladverb</span></span> ist <span class="w" data-type="adv" onclick="this.classList.toggle('active')"><strong>hier</strong><span class="anno">Lokaladverb</span></span> ein Fest. <span class="w" data-type="adv" onclick="this.classList.toggle('active')"><strong>Deshalb</strong><span class="anno">Kausaladverb</span></span> feiern alle <span class="w" data-type="adv" onclick="this.classList.toggle('active')"><strong>sehr</strong><span class="anno">Modaladverb</span></span> fröhlich.</p>`,
         definition: "Adverbien nennt man auch Umstandswörter. Sie geben genauere Informationen zu Ort, Zeit, Grund oder Art und Weise. Adverbien beziehen sich oft auf ein Verb, ein Adjektiv oder den ganzen Satz. Im Gegensatz zu vielen anderen Wortarten bleiben sie meistens unverändert.",
         easy: "Sie antworten oft auf Fragen wie wo, wann, wie oder warum. Adverbien werden nicht gesteigert und haben keinen Artikel.",
@@ -2455,7 +2482,6 @@
         id: "numerale",
         chapter: "wortarten",
         title: "Numerale",
-        image: "assets/numerale.webp",
         contextStory: `<p>Beim <span class="w" data-type="num" onclick="this.classList.toggle('active')"><strong>zweiten</strong><span class="anno">Ordinalzahl</span></span> Klassenausflug waren <span class="w" data-type="num" onclick="this.classList.toggle('active')"><strong>vierundzwanzig</strong><span class="anno">Kardinalzahl</span></span> Schüler dabei. <span class="w" data-type="num" onclick="this.classList.toggle('active')"><strong>Die Hälfte</strong><span class="anno">Bruchzahl</span></span> fuhr mit dem Bus, <span class="w" data-type="num" onclick="this.classList.toggle('active')"><strong>viele</strong><span class="anno">unbestimmtes Zahlwort</span></span> mit dem Fahrrad.</p>`,
         definition: "Numerale nennt man auch Zahlwörter. Sie geben an, wie viele Dinge oder Personen gemeint sind, an welcher Stelle etwas steht oder welcher Teil eines Ganzen bezeichnet wird. Numerale können genaue Zahlen, Reihenfolgen, Bruchteile oder unbestimmte Mengen ausdrücken.",
         easy: "Sie beantworten Fragen wie wie viele, der wievielte oder welcher Teil.",
@@ -2482,7 +2508,6 @@
         id: "praepositionen",
         chapter: "wortarten",
         title: "Präpositionen",
-        image: "assets/praepositionen.webp",
         contextStory: `<p>Das Buch liegt <span class="w" data-type="pp" onclick="this.classList.toggle('active')"><strong>auf dem Tisch</strong><span class="anno">Wo? → Dativ</span></span>. Lege es <span class="w" data-type="pp" onclick="this.classList.toggle('active')"><strong>auf den Tisch</strong><span class="anno">Wohin? → Akkusativ</span></span>! Wir fahren <span class="w" data-type="pp" onclick="this.classList.toggle('active')"><strong>mit dem Bus</strong><span class="anno">Womit? → Dativ</span></span> <span class="w" data-type="pp" onclick="this.classList.toggle('active')"><strong>wegen des Regens</strong><span class="anno">Wegen wessen? → Genitiv</span></span>.</p>`,
         definition: "Präpositionen nennt man auch Verhältniswörter. Sie zeigen, in welchem Verhältnis Wörter oder Wortgruppen zueinander stehen. Häufig geben sie Hinweise auf Ort, Zeit, Grund oder Art und Weise. Präpositionen stehen meistens vor einem Nomen oder Pronomen und verlangen oft einen bestimmten Kasus.",
         easy: "Sie können Ort, Zeit, Grund oder Verhältnis ausdrücken: auf dem Tisch, nach der Pause, wegen des Regens. Viele verlangen einen bestimmten Kasus.",
@@ -2512,7 +2537,6 @@
         id: "bindewoerter",
         chapter: "wortarten",
         title: "Konjunktionen und Subjunktionen",
-        image: "assets/bindewoerter.webp",
         contextStory: `<p>Es regnet, <span class="w" data-type="sub" onclick="this.classList.toggle('active')"><strong>und</strong><span class="anno">Konjunktion: verbindet gleichrangig</span></span> es ist kalt. <span class="w" data-type="sub" onclick="this.classList.toggle('active')"><strong>Weil</strong><span class="anno">Subjunktion: leitet Nebensatz ein</span></span> es regnet, bleiben wir drinnen. <span class="w" data-type="sub" onclick="this.classList.toggle('active')"><strong>Aber</strong><span class="anno">Konjunktion: verbindet gleichrangig (Gegensatz)</span></span> Tom möchte <span class="w" data-type="sub" onclick="this.classList.toggle('active')"><strong>dass</strong><span class="anno">Subjunktion: leitet Nebensatz ein</span></span> wir spielen.</p>`,
         definition: "Konjunktionen und Subjunktionen sind Verbindungswörter. Konjunktionen verbinden gleichrangige Wörter, Wortgruppen oder Hauptsätze. Subjunktionen leiten Nebensätze ein und ordnen sie einem Hauptsatz unter. An ihnen erkennt man oft, ob eine Satzreihe oder ein Satzgefüge vorliegt.",
         easy: "Konjunktionen verbinden Gleichrangiges. Subjunktionen leiten Nebensätze ein. Im Nebensatz steht das Verb oft am Ende.",
@@ -2539,7 +2563,6 @@
         id: "interjektionen",
         chapter: "wortarten",
         title: "Interjektionen",
-        image: "assets/interjektionen.webp",
         contextStory: `<p><span class="w" data-type="interj" onclick="this.classList.toggle('active')"><strong>Hurra!</strong><span class="anno">Freude</span></span> Wir haben gewonnen. <span class="w" data-type="interj" onclick="this.classList.toggle('active')"><strong>Aua!</strong><span class="anno">Schmerz</span></span> Das tut weh. <span class="w" data-type="interj" onclick="this.classList.toggle('active')"><strong>Puh!</strong><span class="anno">Erleichterung</span></span> Das war knapp.</p>`,
         definition: "Interjektionen sind Ausrufe oder Lautäußerungen. Sie drücken spontane Gefühle, Reaktionen oder Geräusche aus. Sie stehen häufig allein oder werden vom restlichen Satz abgetrennt. Interjektionen sind unveränderbar und gehören meist nicht fest zum Satzbau.",
         easy: "Sie stehen oft allein oder am Satzanfang und haben häufig ein Ausrufezeichen. Sie drücken Freude, Schmerz, Ekel oder Überraschung aus.",
@@ -2566,7 +2589,6 @@
         id: "konjugation",
         chapter: "verben",
         title: "Konjugation",
-        image: "assets/konjugation.webp",
         contextStory: `<p><span class="w" data-type="verb" onclick="this.classList.toggle('active')"><strong>Ich frühstücke</strong><span class="anno">1. Person Singular</span></span>, <span class="w" data-type="verb" onclick="this.classList.toggle('active')"><strong>du frühstückst</strong><span class="anno">2. Person Singular</span></span>, <span class="w" data-type="verb" onclick="this.classList.toggle('active')"><strong>er frühstückt</strong><span class="anno">3. Person Singular</span></span>. <span class="w" data-type="verb" onclick="this.classList.toggle('active')"><strong>Wir frühstücken</strong><span class="anno">1. Person Plural</span></span> zusammen, <span class="w" data-type="verb" onclick="this.classList.toggle('active')"><strong>ihr frühstückt</strong><span class="anno">2. Person Plural</span></span>, <span class="w" data-type="verb" onclick="this.classList.toggle('active')"><strong>sie frühstücken</strong><span class="anno">3. Person Plural</span></span>.</p>`,
         definition: "Konjugation bedeutet, dass ein Verb seine Form verändert. Die Verbform passt sich an Person, Numerus, Zeitform und Modus an. Dadurch erkennt man zum Beispiel, wer handelt, wann etwas geschieht und wie die Aussage gemeint ist. Konjugierte Verben sind deshalb besonders wichtig für den Aufbau eines Satzes.",
         easy: "Aus gehen wird: ich gehe, du gehst, er geht, wir gehen. Die Endung verändert sich.",
@@ -2593,7 +2615,6 @@
         id: "zeitformen",
         chapter: "verben",
         title: "Zeitformen",
-        image: "assets/zeitformen.webp",
         contextStory: `<p><span class="w" data-type="verb" onclick="this.classList.toggle('active')"><strong>Mia schreibt</strong><span class="anno">Präsens: Gegenwart</span></span> einen Brief. <span class="w" data-type="verb" onclick="this.classList.toggle('active')"><strong>Gestern schrieb</strong><span class="anno">Präteritum: Vergangenheit</span></span> sie eine Karte. <span class="w" data-type="verb" onclick="this.classList.toggle('active')"><strong>Sie hat</strong><span class="anno">Perfekt: Vergangenheit</span></span> lange <span class="w" data-type="verb" onclick="this.classList.toggle('active')"><strong>gearbeitet</strong><span class="anno">Partizip II</span></span>. <span class="w" data-type="verb" onclick="this.classList.toggle('active')"><strong>Morgen wird</strong><span class="anno">Futur I: Zukunft</span></span> sie <span class="w" data-type="verb" onclick="this.classList.toggle('active')"><strong>abschicken</strong><span class="anno">Infinitiv</span></span>.</p>`,
         definition: "Zeitformen zeigen, wann etwas geschieht. Ein Verb kann ausdrücken, ob eine Handlung in der Gegenwart, in der Vergangenheit oder in der Zukunft stattfindet. Im Deutschen unterscheidet man sechs wichtige Zeitformen: Präsens, Präteritum, Perfekt, Plusquamperfekt, Futur I und Futur II. Manche Zeitformen bestehen nur aus einer Verbform, andere werden mit Hilfsverben wie haben, sein oder werden gebildet.",
         easy: "Deutsch unterscheidet sechs zentrale Zeitformen. Perfekt wird oft mit haben/sein + Partizip II gebildet. Futur I wird mit werden + Infinitiv gebildet.",
@@ -2623,7 +2644,6 @@
         id: "modus",
         chapter: "verben",
         title: "Modus",
-        image: "assets/modus.webp",
         contextStory: `<p>Der Lehrer sagt: „<span class="w" data-type="verb" onclick="this.classList.toggle('active')"><strong>Lies</strong><span class="anno">Imperativ: Aufforderung</span></span> den Text!“ <span class="w" data-type="verb" onclick="this.classList.toggle('active')"><strong>Ich lerne</strong><span class="anno">Indikativ: Tatsache</span></span> für die Prüfung. Er sagt, er <span class="w" data-type="verb" onclick="this.classList.toggle('active')"><strong>lerne</strong><span class="anno">Konjunktiv I: indirekte Rede</span></span> gern. <span class="w" data-type="verb" onclick="this.classList.toggle('active')"><strong>Wenn ich Zeit hätte</strong><span class="anno">Konjunktiv II: Irreales/Wunsch</span></span>, würde ich mehr lesen.</p>`,
         definition: "Der Modus beschreibt die Aussageweise eines Verbs. Er zeigt, wie eine Aussage gemeint ist: als Tatsache, Aufforderung, fremde Aussage, Wunsch oder Möglichkeit. Zu den wichtigsten Modi gehören Indikativ, Imperativ, Konjunktiv I und Konjunktiv II. Der Modus hilft also dabei zu erkennen, ob etwas wirklich geschieht, verlangt wird oder nur vorgestellt ist.",
         easy: "Es geht darum, ob etwas wirklich, gefordert, wiedergegeben oder nur möglich ist. Indikativ = Tatsache, Imperativ = Aufforderung, Konjunktiv I = fremde Rede, Konjunktiv II = Wunsch/Irreales.",
@@ -2650,7 +2670,6 @@
         id: "aktiv-passiv",
         chapter: "verben",
         title: "Aktiv und Passiv",
-        image: "assets/aktiv-und-passiv.webp",
         contextStory: `<p>Der Lehrer <span class="w" data-type="verb" onclick="this.classList.toggle('active')"><strong>erklärt</strong><span class="anno">Aktiv: wer handelt</span></span> die Regel. → Die Regel <span class="w" data-type="verb" onclick="this.classList.toggle('active')"><strong>wird erklärt</strong><span class="anno">Vorgangspassiv: was geschieht</span></span>. → Die Regel <span class="w" data-type="verb" onclick="this.classList.toggle('active')"><strong>ist erklärt</strong><span class="anno">Zustandspassiv: Ergebnis</span></span>.</p>`,
         definition: "Aktiv und Passiv beschreiben, worauf der Schwerpunkt einer Aussage liegt. Im Aktiv steht im Vordergrund, wer etwas tut. Im Passiv steht im Vordergrund, was geschieht oder welches Ergebnis entsteht. Man unterscheidet dabei häufig zwischen Vorgangspassiv und Zustandspassiv.",
         easy: "Aktiv fragt: Wer handelt? Passiv fragt: Was geschieht? Vorgangspassiv = werden + Partizip II. Zustandspassiv = sein + Partizip II.",
@@ -2680,7 +2699,6 @@
         id: "kasus",
         chapter: "nomen",
         title: "Kasus",
-        image: "assets/kasus.webp",
         contextStory: `<p><span class="w nom" onclick="this.classList.toggle('active')"><strong>Der Briefträger</strong><span class="anno">Wer? → Nominativ</span></span> öffnet vorsichtig <span class="w akk" onclick="this.classList.toggle('active')"><strong>das schwere Tor</strong><span class="anno">Wen/Was? → Akkusativ</span></span>. Er gibt <span class="w dat" onclick="this.classList.toggle('active')"><strong>dem lauten Hund</strong><span class="anno">Wem? → Dativ</span></span> ein Leckerli. Wegen <span class="w gen" onclick="this.classList.toggle('active')"><strong>des starken Regens</strong><span class="anno">Wessen? → Genitiv</span></span> ist alles nass.</p>`,
         definition: "Der Kasus ist der grammatische Fall eines Nomens oder einer Nomengruppe. Er zeigt, welche Rolle ein Nomen im Satz übernimmt. Im Deutschen gibt es vier Fälle: Nominativ, Genitiv, Dativ und Akkusativ. Man erkennt den Kasus oft an der Frageprobe und an den veränderten Artikeln.",
         easy: "Die vier Fälle heißen Nominativ, Genitiv, Dativ und Akkusativ. Die Fragen sind: Wer/Was? Wessen? Wem? Wen/Was?",
@@ -2707,7 +2725,6 @@
         id: "genus",
         chapter: "nomen",
         title: "Genus",
-        image: "assets/genus.webp",
         contextStory: `<p><span class="w" data-type="genus" onclick="this.classList.toggle('active')"><strong>Der</strong><span class="anno">maskulin</span></span> Tisch steht in <span class="w" data-type="genus" onclick="this.classList.toggle('active')"><strong>der</strong><span class="anno">feminin</span></span> Küche. Auf <span class="w" data-type="genus" onclick="this.classList.toggle('active')"><strong>dem</strong><span class="anno">neutrum</span></span> Tisch liegt <span class="w" data-type="genus" onclick="this.classList.toggle('active')"><strong>die</strong><span class="anno">feminin</span></span> Lampe. <span class="w" data-type="genus" onclick="this.classList.toggle('active')"><strong>Das</strong><span class="anno">neutrum</span></span> Mädchen spielt dort.</p>`,
         definition: "Das Genus ist das grammatische Geschlecht eines Nomens. Im Deutschen gibt es drei Genera: maskulin, feminin und neutrum. Man erkennt sie meistens am Artikel der, die oder das. Das grammatische Geschlecht muss nicht immer mit dem natürlichen Geschlecht übereinstimmen.",
         easy: "Die drei Genera sind maskulin, feminin und neutrum. Der Artikel zeigt meist das Genus: der Tisch (maskulin), die Lampe (feminin), das Buch (neutrum).",
@@ -2734,7 +2751,6 @@
         id: "numerus",
         chapter: "nomen",
         title: "Numerus",
-        image: "assets/numerus.webp",
         contextStory: `<p>Im Zoo ist ein <span class="w" data-type="num" onclick="this.classList.toggle('active')"><strong>Elefant</strong><span class="anno">Singular: Einzahl</span></span>. Aber dort leben auch viele <span class="w" data-type="num" onclick="this.classList.toggle('active')"><strong>Elefanten</strong><span class="anno">Plural: Mehrzahl</span></span>. Das <span class="w" data-type="num" onclick="this.classList.toggle('active')"><strong>Kind</strong><span class="anno">Singular</span></span> schaut den <span class="w" data-type="num" onclick="this.classList.toggle('active')"><strong>Tieren</strong><span class="anno">Plural</span></span> zu.</p>`,
         definition: "Der Numerus gibt an, ob ein Nomen in der Einzahl oder in der Mehrzahl steht. Die Einzahl nennt man Singular, die Mehrzahl nennt man Plural. Im Plural verändert sich häufig die Form des Nomens und manchmal auch das Verb im Satz. Der Numerus hilft also zu erkennen, ob von einer Sache oder von mehreren gesprochen wird.",
         easy: "Singular bedeutet Einzahl, Plural bedeutet Mehrzahl. Im Plural ändert sich oft die Nomenform: der Hund – die Hunde.",
@@ -2764,7 +2780,6 @@
         id: "deklination",
         chapter: "nomen",
         title: "Deklination",
-        image: "assets/deklination.webp",
         contextStory: `<p><span class="w nom" onclick="this.classList.toggle('active')"><strong>Der kleine Hund</strong><span class="anno">Nominativ</span></span> läuft. Ich sehe <span class="w akk" onclick="this.classList.toggle('active')"><strong>den kleinen Hund</strong><span class="anno">Akkusativ</span></span>. Ich gebe <span class="w dat" onclick="this.classList.toggle('active')"><strong>dem kleinen Hund</strong><span class="anno">Dativ</span></span> ein Leckerli. Wegen <span class="w gen" onclick="this.classList.toggle('active')"><strong>des kleinen Hundes</strong><span class="anno">Genitiv</span></span> ist alles nass.</p>`,
         definition: "Deklination bedeutet, dass Nomen, Artikel, Pronomen und Adjektive ihre Form verändern. Diese Veränderung hängt von Kasus, Numerus und Genus ab. Besonders deutlich sieht man die Deklination an Artikeln wie der, des, dem und den. Sie hilft dabei, die Rolle einer Nomengruppe im Satz zu bestimmen.",
         easy: "Die Form richtet sich nach Kasus, Numerus und Genus. In einer Nomengruppe verändern sich oft Artikel, Adjektiv und Nomen gleichzeitig.",
@@ -3020,9 +3035,10 @@
 
     const completed = new Set(JSON.parse(storage.getItem("grammatikDone") || "[]"));
     let activeTopic = topics[0];
-    let activeView = "topic";
+    let activeView = "overview";
 
     const nav = document.querySelector("#topicNav");
+    const navToggle = document.querySelector("#navToggle");
     const topicArea = document.querySelector("#topicArea");
     const currentPath = document.querySelector("#currentPath");
     const overview = document.querySelector("#overview");
@@ -3039,7 +3055,7 @@
       10: "Guter Einstieg: Du hast die ersten Schritte gemacht. Bleib neugierig und nutze die Beispiele zum Vergleichen.",
       20: "Du kommst ins Arbeiten: Wiederhole kurz, was du bereits sicher erkennst, bevor du weitergehst.",
       30: "Solider Aufbau: Mehrere Grundlagen sitzen schon. Kleine Fehler sind jetzt hilfreiche Hinweise.",
-      40: "Du bist gut unterwegs: Verbinde die Infografiken mit den Mini-Checks, dann wird dein Wissen stabiler.",
+      40: "Du bist gut unterwegs: Verbinde die Merktafeln mit den Mini-Checks, dann wird dein Wissen stabiler.",
       50: "Halbzeit: Du hast schon viel geschafft. Nimm dir bei unsicheren Themen bewusst noch einmal Zeit.",
       60: "Starker Lernweg: Du erkennst immer mehr Zusammenhänge. Achte jetzt auf feine Unterschiede.",
       70: "Sehr ordentlich: Die meisten Themen sind bearbeitet. Prüfe gezielt, wo du noch schwankst.",
@@ -3053,7 +3069,7 @@
         const buttons = topics
           .filter(topic => topic.chapter === chapterId)
           .map(topic => `
-            <button class="topic-button ${activeView === "topic" && topic.id === activeTopic.id ? "active" : ""} ${completed.has(topic.id) ? "done" : ""}" data-id="${topic.id}" data-chapter="${topic.chapter}" type="button">
+            <button class="topic-button ${activeView === "topic" && topic.id === activeTopic.id ? "active" : ""} ${completed.has(topic.id) ? "done" : ""}" data-id="${topic.id}" data-chapter="${topic.chapter}" type="button"${activeView === "topic" && topic.id === activeTopic.id ? ' aria-current="true"' : ''}>
               <span class="dot" aria-hidden="true"></span>
               <span>${topic.title}</span>
               <span class="done-mark" aria-label="abgeschlossen">OK</span>
@@ -3065,7 +3081,7 @@
       const quizButton = `
         <section class="nav-group">
           <h2>Kapitel 4: Teste dein Wissen</h2>
-          <button class="topic-button ${activeView === "quiz" ? "active" : ""}" id="quizNavButton" data-chapter="test" type="button">
+          <button class="topic-button ${activeView === "quiz" ? "active" : ""}" id="quizNavButton" data-chapter="test" type="button"${activeView === "quiz" ? ' aria-current="true"' : ''}>
             <span class="dot" aria-hidden="true"></span>
             <span>Abschlusstest Wortarten</span>
             <span class="done-mark" aria-hidden="true">OK</span>
@@ -3095,7 +3111,7 @@
       if (topic.discovery) {
         discoveryHtml = `
           <section class="discovery">
-            <h3 style="margin:0 0 8px;">1. Beobachte und entdecke</h3>
+            <h3>1. Beobachte und entdecke</h3>
             <p>${topic.discovery.text}</p>
             <ul>
               ${topic.discovery.items.map(item => `<li>${item}</li>`).join("")}
@@ -3109,8 +3125,8 @@
       let minimalPairsHtml = "";
       if (topic.minimalPairs) {
         minimalPairsHtml = `
-          <section>
-            <h3 style="margin:0 0 10px;">${topic.discovery ? "2" : "1"}. Minimalpaare: Ein Wort, verschiedene Formen</h3>
+          <section class="minimal-pairs-block">
+            <h3>${topic.discovery ? "2" : "1"}. Minimalpaare: Ein Wort, verschiedene Formen</h3>
             <div class="minimal-pairs">
               ${topic.minimalPairs.map(pair => `
                 <div class="pair">
@@ -3142,34 +3158,67 @@
         `;
       }
 
+      const tafel = LernTafeln.render(topic.id);
+      const videoHtml = `
+        <section class="video-card">
+          <h3>Passende Erklärvideos</h3>
+          <div class="video-links">
+            ${(topic.videoLinks && topic.videoLinks.length ? topic.videoLinks : [["ivi education: Deutsch", IVI_VIDEO_URL]]).map(([label, url]) => `<a href="${url}" target="_blank" rel="noopener">${label}</a>`).join("")}
+          </div>
+        </section>
+      `;
+      const exploreParts = [discoveryHtml, minimalPairsHtml].filter(Boolean);
+      const exploreHtml = exploreParts.length
+        ? `<div class="explore-grid${exploreParts.length === 1 ? " single" : ""}">${exploreParts.join("")}</div>`
+        : "";
+
       topicArea.innerHTML = `
-        <aside class="visual-panel">
-          <img src="${topic.image}" alt="Infografik: ${topic.title}">
-          ${contextHtml}
-          <section class="video-card">
-            <h3>Passende Erklärvideos</h3>
-            <div class="video-links">
-              ${(topic.videoLinks && topic.videoLinks.length ? topic.videoLinks : [["ivi education: Deutsch", IVI_VIDEO_URL]]).map(([label, url]) => `<a href="${url}" target="_blank" rel="noopener">${label}</a>`).join("")}
-            </div>
-          </section>
-        </aside>
-        <article class="topic-card">
-          <header class="topic-head" data-chapter="${topic.chapter}">
+        ${tafel}
+        ${tafel ? "" : `
+          <header class="topic-fallback-head">
             <p>${chapterLabel}</p>
             <h2>${topic.title}</h2>
-          </header>
-          <div class="topic-body">
-            ${introHtml}
-            ${discoveryHtml}
-            ${minimalPairsHtml}
-            <div class="definition" id="${ruleId}" style="${topic.discovery ? 'display:none;' : ''}">${topic.definition}</div>
-            <div class="memory-box"><strong>Merksatz</strong><span>${memorySentences[topic.id]}</span></div>
-            <div class="info-grid">
-              <section class="info-box"><h3>Einfach erklärt</h3><p>${topic.easy}</p></section>
-              <section class="info-box"><h3>Genauer erklärt</h3><ul>${topic.deep.map(item => `<li>${item}</li>`).join("")}</ul></section>
-              <section class="info-box"><h3>Beispiele im Kontext</h3><ul>${topic.examples.map(item => `<li>${item}</li>`).join("")}</ul></section>
-              <section class="notice"><strong>Achtung</strong> <span>${topic.mistake}</span></section>
+          </header>`}
+        <div class="lesson-flow">
+          ${contextHtml ? `
+          <section class="lesson-block" aria-labelledby="context-title-${topic.id}">
+            <header class="lesson-head">
+              <p class="lesson-kicker">Im Satz</p>
+              <h2 id="context-title-${topic.id}">Sprachprobe</h2>
+            </header>
+            <div class="context-grid">
+              ${contextHtml}
+              ${videoHtml}
             </div>
+          </section>` : `
+          <section class="lesson-block">
+            ${videoHtml}
+          </section>`}
+
+          <section class="lesson-block" aria-labelledby="explain-title-${topic.id}">
+            <header class="lesson-head">
+              <p class="lesson-kicker">Verstehen</p>
+              <h2 id="explain-title-${topic.id}">Die Regel im Zusammenhang</h2>
+            </header>
+            <div class="explain-flow">
+              ${introHtml}
+              ${exploreHtml}
+              <div class="definition" id="${ruleId}" style="${topic.discovery ? 'display:none;' : ''}">${topic.definition}</div>
+              ${tafel ? "" : `<div class="memory-box"><strong>Merksatz</strong><span>${memorySentences[topic.id]}</span></div>`}
+              <div class="info-grid">
+                <section class="info-box"><h3>Einfach erklärt</h3><p>${topic.easy}</p></section>
+                <section class="info-box"><h3>Genauer erklärt</h3><ul>${topic.deep.map(item => `<li>${item}</li>`).join("")}</ul></section>
+                <section class="info-box"><h3>Beispiele im Kontext</h3><ul>${topic.examples.map(item => `<li>${item}</li>`).join("")}</ul></section>
+                <section class="notice"><strong>Achtung</strong> <span>${topic.mistake}</span></section>
+              </div>
+            </div>
+          </section>
+
+          <section class="lesson-block" aria-labelledby="checks-title-${topic.id}">
+            <header class="lesson-head">
+              <p class="lesson-kicker">Übungen</p>
+              <h2 id="checks-title-${topic.id}">Prüfe dein Verständnis</h2>
+            </header>
             <section class="checks" id="checks">
               ${renderChoice(topic)}
               ${renderCloze(topic)}
@@ -3177,10 +3226,28 @@
               ${renderExtraCheck(topic)}
             </section>
             ${renderDeepTask(topic)}
-          </div>
-        </article>
+          </section>
+        </div>
       `;
       wireChecks(topic);
+      makeStoryWordsAccessible();
+    }
+
+    function makeStoryWordsAccessible() {
+      topicArea.querySelectorAll(".story-box .w").forEach(word => {
+        word.tabIndex = 0;
+        word.setAttribute("role", "button");
+        word.setAttribute("aria-expanded", word.classList.contains("active") ? "true" : "false");
+        word.onclick = () => {
+          const open = word.classList.toggle("active");
+          word.setAttribute("aria-expanded", open ? "true" : "false");
+        };
+        word.addEventListener("keydown", event => {
+          if (event.key !== "Enter" && event.key !== " ") return;
+          event.preventDefault();
+          word.onclick();
+        });
+      });
     }
 
     function renderChoice(topic) {
@@ -3727,7 +3794,7 @@
       renderTopic(topic);
       renderNav();
       updateProgress();
-      window.scrollTo({ top: 0, behavior: "smooth" });
+      if (!LernTafeln.focusHeading()) window.scrollTo({ top: 0, behavior: "smooth" });
     }
 
     function showQuiz() {
@@ -3760,12 +3827,21 @@
     });
 
     resetProgressBtn.addEventListener("click", () => {
+      if (!window.confirm("Möchtest du deinen Fortschritt im Paket „Wortarten“ wirklich zurücksetzen?")) return;
       completed.clear();
       try { storage.removeItem("grammatikDone"); } catch(e) {}
       window.SprachwissenProgress?.resetPackage("wortarten");
       renderNav();
       updateProgress();
     });
+
+    if (navToggle) {
+      navToggle.addEventListener("click", () => {
+        const open = nav.classList.toggle("open");
+        navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+        navToggle.textContent = open ? "Themen ausblenden" : "Themen anzeigen";
+      });
+    }
 
     renderNav();
     hideQuiz();

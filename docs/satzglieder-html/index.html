@@ -898,13 +898,17 @@
       .memory-box { grid-template-columns: 1fr; }
     }
   </style>
+  <link rel="stylesheet" href="../assets/lern-tafeln.css">
+  <link rel="stylesheet" href="../assets/asw-lernseite.css">
+  <script src="../assets/lern-tafeln.js"></script>
 </head>
 <body>
   <div class="app">
     <aside class="side" aria-label="Themennavigation">
       <section class="brand">
-        <h1>Deutsch Sprachwissen II (Satzglieder) 8/9/10</h1>
-        <p>Satzglieder und Satzstrukturen für Lernpartnerinnen und Lernpartner</p>
+        <p class="brand-kicker">Deutsch · Sprachwissen II</p>
+        <h1>Satzglieder</h1>
+        <p class="brand-sub">8 / 9 / 10 · Grammatik-Lernpaket</p>
       </section>
       <section class="progress-box" aria-label="Fortschritt">
         <div class="progress-title">
@@ -915,6 +919,7 @@
         <div class="progress-feedback" id="progressFeedback" aria-live="polite"></div>
         <button class="reset-progress-button" id="resetProgressBtn" type="button">Fortschritt zurücksetzen</button>
       </section>
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="topicNav">Themen anzeigen</button>
       <nav id="topicNav"></nav>
     </aside>
 
@@ -922,11 +927,15 @@
       <header class="topbar">
         <div class="topbar-title"><strong id="currentPath">Überblick</strong><span class="subject-label">Deutsch Sprachwissen II (Satzglieder) 8/9/10</span></div>
         <div class="actions">
-          <a href="https://asw-wutoeschingen.de" target="_blank" rel="noopener noreferrer" aria-label="Website der Alemannenschule Wutöschingen öffnen">
-            <img class="school-logo" src="assets/asw-logo.png" alt="Alemannenschule Wutöschingen Logo">
-          </a>
-          <img class="grammar-icon" src="assets/grammatik-icon.png" alt="Grammatik-Icon: Subjekt Prädikat Objekt">
-          <button class="action" id="overviewBtn" type="button">Überblick</button>
+          <div class="logo-row">
+            <a class="logo-chip" href="https://asw-wutoeschingen.de" target="_blank" rel="noopener noreferrer" aria-label="Website der Alemannenschule Wutöschingen öffnen">
+              <img class="school-logo" src="assets/asw-logo.png" alt="Alemannenschule Wutöschingen">
+            </a>
+            <a class="logo-chip logo-chip-diler" href="https://www.digitale-lernumgebung.de/" target="_blank" rel="noopener noreferrer" aria-label="DiLer – Digitale Lernumgebung öffnen">
+              <img class="diler-logo" src="assets/diler-logo.png" alt="DiLer – Digitale Lernumgebung">
+            </a>
+          </div>
+          <a class="action" id="overviewBtn" href="../index.html">Überblick</a>
           <button class="action primary" id="completeBtn" type="button">Ich habe das Thema verstanden</button>
         </div>
       </header>
@@ -934,24 +943,45 @@
       <div class="content">
         <section class="overview-band" id="overview">
           <div class="overview-copy">
+            <p class="overview-kicker">Deutsch · Sprachwissen II · 8 / 9 / 10</p>
             <h2>Satzglieder, Satzarten und Satzstrukturen sicher bestimmen</h2>
-            <p>Diese Lernumgebung führt Schritt für Schritt durch die wichtigsten Grundlagen: vom Subjekt über Objekte bis zu Satzreihe, Satzgefüge und Feldermodell.</p>
-            <div class="chapter-strip">
-              <div class="chapter-chip" data-icon="1">Satzglieder<span>erkennen und unterscheiden</span></div>
-              <div class="chapter-chip" data-icon="2">Satzarten und Satzstrukturen<span>verstehen</span></div>
-              <div class="chapter-chip" data-icon="3">Feldermodell<span>kennenlernen</span></div>
-              <div class="chapter-chip" data-icon="4">Teste dein Wissen<span>Wissen im Abschlusstest überprüfen</span></div>
-            </div>
-            <div class="overview-icons" aria-label="Schnelle Orientierung">
-              <div class="overview-icon-tile"><strong>S</strong><span>Subjekt</span></div>
-              <div class="overview-icon-tile"><strong>P</strong><span>Prädikat</span></div>
-              <div class="overview-icon-tile"><strong>O</strong><span>Objekte</span></div>
-              <div class="overview-icon-tile"><strong>H</strong><span>Hauptsatz</span></div>
-              <div class="overview-icon-tile"><strong>N</strong><span>Nebensatz</span></div>
-              <div class="overview-icon-tile"><strong>F</strong><span>Felder</span></div>
-            </div>
+            <p class="overview-lead">Diese Lernumgebung führt Schritt für Schritt durch die wichtigsten Grundlagen: vom Subjekt über Objekte bis zu Satzreihe, Satzgefüge und Feldermodell.</p>
           </div>
-          <img class="overview-img" src="assets/uebersicht-satzglieder.webp" alt="Übersicht: Satzglieder und Satzarten">
+
+          <ol class="chapter-register" aria-label="Kapitelübersicht">
+            <li>
+              <span class="chapter-number" aria-hidden="true">01</span>
+              <div>
+                <h3>Satzglieder</h3>
+                <p>erkennen und unterscheiden</p>
+                <p class="chapter-topics">Subjekt, Prädikat, Objekte, Adverbiale Bestimmungen, Attribute</p>
+              </div>
+            </li>
+            <li>
+              <span class="chapter-number" aria-hidden="true">02</span>
+              <div>
+                <h3>Satzarten und Satzstrukturen</h3>
+                <p>verstehen</p>
+                <p class="chapter-topics">Hauptsatz, Nebensatz, Satzreihe, Satzgefüge, Infinitivgruppe, Partizipialgruppe</p>
+              </div>
+            </li>
+            <li>
+              <span class="chapter-number" aria-hidden="true">03</span>
+              <div>
+                <h3>Feldermodell</h3>
+                <p>kennenlernen</p>
+                <p class="chapter-topics">Koordinationsfeld, Vorfeld, linke Satzklammer, Mittelfeld, rechte Satzklammer, Nachfeld</p>
+              </div>
+            </li>
+            <li>
+              <span class="chapter-number" aria-hidden="true">04</span>
+              <div>
+                <h3>Teste dein Wissen</h3>
+                <p>Wissen im Abschlusstest überprüfen</p>
+              </div>
+            </li>
+          </ol>
+
           <section class="learning-goals" aria-labelledby="learningGoalsTitle">
             <h3 id="learningGoalsTitle">Teillernziele</h3>
             <ul>
@@ -970,7 +1000,8 @@
 
         <section class="topic-layout" id="topicArea" aria-live="polite"></section>
 
-        <p class="footer-note">Die Video-Schaltfläche führt zu passenden Deutsch- und Grammatikvideos. Das Feldermodell ist als PDF eingebunden.</p>
+        <p class="footer-note">Die Video-Schaltfläche führt zu passenden Deutsch- und Grammatikvideos.</p>
+        <p class="ki-hinweis"><strong>Hinweis:</strong> Die Inhalte dieses Lernpakets wurden mit Unterstützung von Künstlicher Intelligenz (KI) erstellt und redaktionell überprüft.</p>
 
         <section id="testSection">
           <h2>Teste dein Wissen: Satzglieder und Satzstrukturen</h2>
@@ -1038,7 +1069,6 @@
     "id": "subjekt",
     "chapter": "satzglieder",
     "title": "Subjekt",
-    "image": "assets/subjekt.webp",
     "definition": "Das Subjekt ist ein Satzglied. Es sagt, wer oder was etwas tut, ist oder erlebt. Meistens steht es im Nominativ und passt mit dem Prädikat zusammen.",
     "easy": "Du findest das Subjekt mit der Frage: Wer oder was?",
     "deep": [
@@ -1132,7 +1162,6 @@
     "id": "praedikat",
     "chapter": "satzglieder",
     "title": "Prädikat",
-    "image": "assets/praedikat.webp",
     "definition": "Das Prädikat ist der Verbteil des Satzes. Es sagt, was geschieht oder was jemand tut. Es kann einteilig oder mehrteilig sein.",
     "easy": "Frage: Was geschieht? Was tut jemand?",
     "deep": [
@@ -1195,10 +1224,10 @@
       "extra": {
         "type": "correct",
         "title": "Fehler korrigieren",
-        "prompt": "Korrigiere die Prädikat-Markierung.",
+        "prompt": "Schreibe das vollständige Prädikat auf oder setze im Satz seine Teile in eckige Klammern. Klicke dann auf „Prüfen“.",
         "wrong": "Mia [hat] den Text geschrieben.",
         "answers": [
-          "Mia hat den Text [geschrieben].",
+          "Mia [hat] den Text [geschrieben].",
           "[hat geschrieben]",
           "hat geschrieben"
         ],
@@ -1210,7 +1239,6 @@
     "id": "objekte",
     "chapter": "satzglieder",
     "title": "Objekte",
-    "image": "assets/objekte.webp",
     "definition": "Objekte ergänzen das Prädikat. Sie zeigen, auf wen oder was sich eine Handlung bezieht. Es gibt Akkusativobjekte, Dativobjekte, Genitivobjekte und Präpositionalobjekte.",
     "easy": "Objekte findest du mit passenden Fragen wie Wen oder was?, Wem?, Wessen? oder Worauf?",
     "deep": [
@@ -1297,7 +1325,6 @@
     "id": "adverbiale",
     "chapter": "satzglieder",
     "title": "Adverbiale Bestimmungen",
-    "image": "assets/adverbiale-bestimmungen.webp",
     "definition": "Adverbiale Bestimmungen geben genauere Informationen zu den Umständen einer Handlung. Sie zeigen zum Beispiel Ort, Zeit, Grund oder Art und Weise.",
     "easy": "Typische Fragen sind: Wo? Wann? Warum? Wie?",
     "deep": [
@@ -1391,7 +1418,6 @@
     "id": "attribute",
     "chapter": "satzglieder",
     "title": "Attribute",
-    "image": "assets/attribute.webp",
     "definition": "Attribute beschreiben ein Nomen genauer. Sie sind keine eigenen Satzglieder, sondern Teile eines Satzglieds.",
     "easy": "Attribute beantworten oft Fragen wie: Was für ein? Welche? Wessen?",
     "deep": [
@@ -1469,7 +1495,6 @@
     "id": "hauptsatz",
     "chapter": "satzarten",
     "title": "Hauptsatz",
-    "image": "assets/hauptsatz.webp",
     "definition": "Ein Hauptsatz ist ein selbstständiger Satz. Er kann meistens allein stehen und enthält in der Regel Subjekt und Prädikat.",
     "easy": "Im Aussagesatz steht das finite Verb im Hauptsatz meist an zweiter Stelle.",
     "deep": [
@@ -1554,7 +1579,6 @@
     "id": "nebensatz",
     "chapter": "satzarten",
     "title": "Nebensatz",
-    "image": "assets/nebensatz.webp",
     "definition": "Ein Nebensatz ist ein abhängiger Satz. Er kann meistens nicht allein stehen und hängt von einem Hauptsatz ab.",
     "easy": "Nebensätze beginnen oft mit einem Einleitewort wie weil, dass, wenn oder obwohl.",
     "deep": [
@@ -1629,7 +1653,6 @@
     "id": "satzreihe",
     "chapter": "satzarten",
     "title": "Satzreihe",
-    "image": "assets/satzreihe.webp",
     "definition": "Eine Satzreihe verbindet mindestens zwei gleichrangige Hauptsätze. Beide Teile können meistens allein stehen.",
     "easy": "Satzreihe bedeutet: Hauptsatz + Hauptsatz.",
     "deep": [
@@ -1713,7 +1736,6 @@
     "id": "satzgefuege",
     "chapter": "satzarten",
     "title": "Satzgefüge",
-    "image": "assets/satzgefuege.webp",
     "definition": "Ein Satzgefüge besteht aus mindestens einem Hauptsatz und einem Nebensatz. Der Nebensatz ist dem Hauptsatz untergeordnet.",
     "easy": "Satzgefüge bedeutet: Hauptsatz + Nebensatz.",
     "deep": [
@@ -1791,7 +1813,6 @@
     "id": "infinitivgruppe",
     "chapter": "satzarten",
     "title": "Infinitivgruppe",
-    "image": "assets/infinitivgruppe.webp",
     "definition": "Eine Infinitivgruppe enthält ein Verb in der Grundform, meistens mit zu. Sie hat kein eigenes finites Verb.",
     "easy": "Typische Formen sind um ... zu, ohne ... zu und statt ... zu.",
     "deep": [
@@ -1868,7 +1889,6 @@
     "id": "partizipgruppe",
     "chapter": "satzarten",
     "title": "Partizipialgruppe",
-    "image": "assets/partizipgruppe.webp",
     "definition": "Eine Partizipialgruppe enthält ein Partizip. Sie hat kein eigenes finites Verb und kann Nebensätze verkürzen oder Nomen genauer beschreiben.",
     "easy": "Partizip I: lachend. Partizip II: geöffnet.",
     "deep": [
@@ -1939,8 +1959,6 @@
     "id": "feldermodell",
     "chapter": "feldermodell",
     "title": "Feldermodell",
-    "image": "assets/feldermodell.pdf",
-    "fileType": "pdf",
     "definition": "Das Feldermodell beschreibt, wie ein deutscher Satz aufgebaut ist. Es ordnet Satzteile in Vorfeld, linke Satzklammer, Mittelfeld, rechte Satzklammer und Nachfeld.",
     "easy": "Das finite Verb hilft beim Erkennen der Satzklammer.",
     "deep": [
@@ -3088,6 +3106,7 @@
     let activeView = "overview";
 
     const nav = document.querySelector("#topicNav");
+    const navToggle = document.querySelector("#navToggle");
     const topicArea = document.querySelector("#topicArea");
     const currentPath = document.querySelector("#currentPath");
     const overview = document.querySelector("#overview");
@@ -3104,7 +3123,7 @@
       10: "Guter Einstieg: Du hast die ersten Schritte gemacht. Bleib neugierig und nutze die Beispiele zum Vergleichen.",
       20: "Du kommst ins Arbeiten: Wiederhole kurz, was du bereits sicher erkennst, bevor du weitergehst.",
       30: "Solider Aufbau: Mehrere Grundlagen sitzen schon. Kleine Fehler sind jetzt hilfreiche Hinweise.",
-      40: "Du bist gut unterwegs: Verbinde die Infografiken mit den Mini-Checks, dann wird dein Wissen stabiler.",
+      40: "Du bist gut unterwegs: Verbinde die Merktafeln mit den Mini-Checks, dann wird dein Wissen stabiler.",
       50: "Halbzeit: Du hast schon viel geschafft. Nimm dir bei unsicheren Themen bewusst noch einmal Zeit.",
       60: "Starker Lernweg: Du erkennst immer mehr Zusammenhänge. Achte jetzt auf feine Unterschiede.",
       70: "Sehr ordentlich: Die meisten Themen sind bearbeitet. Prüfe gezielt, wo du noch schwankst.",
@@ -3132,13 +3151,13 @@
         topics.filter(topic => topic.chapter === chapterId).forEach(topic => {
           const active = activeView === "topic" && topic.id === activeTopic.id ? " active" : "";
           const done = completed.has(topic.id) ? " done" : "";
-          html += '<button class="topic-button' + active + done + '" data-id="' + escapeHtml(topic.id) + '" type="button">';
+          html += '<button class="topic-button' + active + done + '" data-id="' + escapeHtml(topic.id) + '" type="button"' + (activeView === "topic" && topic.id === activeTopic.id ? ' aria-current="true"' : '') + '>';
           html += '<span class="dot" aria-hidden="true"></span><span>' + escapeHtml(topic.title) + '</span><span class="done-mark">OK</span></button>';
         });
         html += "</section>";
       });
       html += '<section class="nav-group"><h2>Kapitel 4: Teste dein Wissen</h2>';
-      html += '<button class="topic-button' + (activeView === "quiz" ? " active" : "") + '" id="quizNavButton" type="button">';
+      html += '<button class="topic-button' + (activeView === "quiz" ? " active" : "") + '" id="quizNavButton" type="button"' + (activeView === "quiz" ? ' aria-current="true"' : '') + '>';
       html += '<span class="dot" aria-hidden="true"></span><span>Abschlusstest</span><span class="done-mark" aria-hidden="true">OK</span></button></section>';
       nav.innerHTML = html;
       nav.querySelectorAll("[data-id]").forEach(button => {
@@ -3147,17 +3166,10 @@
       document.querySelector("#quizNavButton").addEventListener("click", showQuiz);
     }
 
-    function renderMedia(topic) {
-      if (topic.fileType === "pdf") {
-        return '<object class="pdf-frame" data="' + escapeHtml(topic.image) + '" type="application/pdf"><p>Das PDF kann hier geöffnet werden: <a href="' + escapeHtml(topic.image) + '" target="_blank" rel="noopener">Feldermodell öffnen</a></p></object>';
-      }
-      return '<img src="' + escapeHtml(topic.image) + '" alt="Infografik: ' + escapeHtml(topic.title) + '">';
-    }
-
     function renderDiscovery(topic, ruleId) {
       const discovery = topicDiscoveries[topic.id];
       if (!discovery) return "";
-      return '<section class="discovery"><h3>Beobachte und entdecke</h3><p>' + escapeHtml(discovery.text) + '</p><ul>' +
+      return '<section class="discovery"><p>' + escapeHtml(discovery.text) + '</p><ul>' +
         discovery.items.map(item => '<li>' + item + '</li>').join("") +
         '</ul><p><em>' + escapeHtml(discovery.question) + '</em></p><button class="reveal-btn" type="button" onclick="document.getElementById(\'' + escapeHtml(ruleId) + '\').style.display=\'block\'; this.style.display=\'none\'">Regel anzeigen</button></section>';
     }
@@ -3174,27 +3186,37 @@
       const ruleId = "rule-" + topic.id;
       const hasDiscovery = !!topicDiscoveries[topic.id];
       const introHtml = topicIntroTexts[topic.id] ? '<section class="info-box intro-box"><h3>Zum Einstieg</h3><p>' + escapeHtml(topicIntroTexts[topic.id]) + '</p></section>' : "";
-      let html = '<aside class="visual-panel">';
-      html += renderMedia(topic);
-      html += '<section class="video-card"><h3>Passende Erklärvideos</h3><div class="video-links">';
+      const tafel = LernTafeln.render(topic.id);
+      const discoveryHtml = renderDiscovery(topic, ruleId);
       const videoLinks = topic.videoLinks && topic.videoLinks.length ? topic.videoLinks : [["ivi education: Deutsch", VIDEO_URL]];
-      videoLinks.forEach(([label, url]) => {
-        html += '<a href="' + escapeHtml(url) + '" target="_blank" rel="noopener">' + escapeHtml(label) + '</a>';
-      });
-      if (topic.fileType === "pdf") html += '<a href="' + escapeHtml(topic.image) + '" target="_blank" rel="noopener">PDF öffnen</a>';
-      html += '</div></section></aside>';
-      html += '<article class="topic-card"><header class="topic-head" data-chapter="' + escapeHtml(topic.chapter) + '">';
-      html += '<p>' + escapeHtml(chapterLabel) + '</p><h2>' + escapeHtml(topic.title) + '</h2></header>';
-      html += '<div class="topic-body">' + introHtml + renderDiscovery(topic, ruleId) + renderFieldModelTable(topic) + '<div class="definition" id="' + escapeHtml(ruleId) + '"' + (hasDiscovery ? ' style="display:none;"' : '') + '>' + escapeHtml(topic.definition) + '</div>';
-      html += '<div class="memory-box"><strong>Merksatz</strong><span>' + escapeHtml(topic.memory) + '</span></div>';
+      const videoHtml = '<section class="video-card"><h3>Passende Erklärvideos</h3><div class="video-links">' +
+        videoLinks.map(([label, url]) => '<a href="' + escapeHtml(url) + '" target="_blank" rel="noopener">' + escapeHtml(label) + '</a>').join("") +
+        '</div></section>';
+      const fieldTableHtml = tafel ? "" : renderFieldModelTable(topic);
+      let html = tafel;
+      if (!tafel) {
+        html += '<header class="topic-fallback-head"><p>' + escapeHtml(chapterLabel) + '</p><h2>' + escapeHtml(topic.title) + '</h2></header>';
+      }
+      html += '<div class="lesson-flow">';
+      html += '<section class="lesson-block" aria-labelledby="observe-title-' + escapeHtml(topic.id) + '">';
+      html += '<header class="lesson-head"><p class="lesson-kicker">Sprachprobe</p><h2 id="observe-title-' + escapeHtml(topic.id) + '">Beobachte und entdecke</h2></header>';
+      html += discoveryHtml ? '<div class="context-grid">' + discoveryHtml + videoHtml + '</div>' : videoHtml;
+      html += '</section>';
+      html += '<section class="lesson-block" aria-labelledby="explain-title-' + escapeHtml(topic.id) + '">';
+      html += '<header class="lesson-head"><p class="lesson-kicker">Verstehen</p><h2 id="explain-title-' + escapeHtml(topic.id) + '">Die Regel im Zusammenhang</h2></header>';
+      html += '<div class="explain-flow">' + introHtml + fieldTableHtml + '<div class="definition" id="' + escapeHtml(ruleId) + '"' + (hasDiscovery ? ' style="display:none;"' : '') + '>' + escapeHtml(topic.definition) + '</div>';
+      if (!tafel) html += '<div class="memory-box"><strong>Merksatz</strong><span>' + escapeHtml(topic.memory) + '</span></div>';
       html += '<div class="info-grid">';
       html += '<section class="info-box"><h3>Einfach erklärt</h3><p>' + escapeHtml(topic.easy) + '</p></section>';
       html += '<section class="info-box"><h3>Genauer erklärt</h3><ul>' + topic.deep.map(item => '<li>' + escapeHtml(item) + '</li>').join("") + '</ul></section>';
       html += '<section class="info-box"><h3>Beispiele</h3><ul>' + topic.examples.map(item => '<li>' + escapeHtml(item) + '</li>').join("") + '</ul></section>';
       html += '<section class="notice"><strong>Achtung</strong> <span>' + escapeHtml(topic.mistake) + '</span></section>';
-      html += '</div><section class="checks" id="checks">';
+      html += '</div></div></section>';
+      html += '<section class="lesson-block" aria-labelledby="checks-title-' + escapeHtml(topic.id) + '">';
+      html += '<header class="lesson-head"><p class="lesson-kicker">Übungen</p><h2 id="checks-title-' + escapeHtml(topic.id) + '">Prüfe dein Verständnis</h2></header>';
+      html += '<section class="checks" id="checks">';
       html += renderChoice(topic) + renderCloze(topic) + renderMatch(topic) + renderExtraCheck(topic);
-      html += '</section>' + renderDeepTask(topic) + '</div></article>';
+      html += '</section>' + renderDeepTask(topic) + '</section></div>';
       topicArea.innerHTML = html;
       wireChecks(topic);
     }
@@ -3470,7 +3492,7 @@
       renderTopic(activeTopic);
       renderNav();
       updateProgress();
-      window.scrollTo({ top: 0, behavior: "smooth" });
+      if (!LernTafeln.focusHeading()) window.scrollTo({ top: 0, behavior: "smooth" });
     }
 
     function showQuiz() {
@@ -3503,6 +3525,7 @@
     });
 
     resetProgressBtn.addEventListener("click", () => {
+      if (!window.confirm("Möchtest du deinen Fortschritt im Paket „Satzglieder“ wirklich zurücksetzen?")) return;
       completed.clear();
       localStorage.removeItem("satzgliederDone");
       window.SprachwissenProgress?.resetPackage("satzglieder");
@@ -3659,6 +3682,14 @@
 
     document.querySelector("#quizCheckBtn").addEventListener("click", checkQuiz);
     document.querySelector("#quizResetBtn").addEventListener("click", resetQuiz);
+
+    if (navToggle) {
+      navToggle.addEventListener("click", () => {
+        const open = nav.classList.toggle("open");
+        navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+        navToggle.textContent = open ? "Themen ausblenden" : "Themen anzeigen";
+      });
+    }
 
     renderNav();
     renderQuiz();
