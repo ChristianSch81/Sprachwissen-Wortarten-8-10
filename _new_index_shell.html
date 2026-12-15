@@ -1,0 +1,1063 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sprachwissen I und II · Deutsch 8/9/10</title>
+  <meta name="description" content="Zwei Lernpakete für den Deutschunterricht: Wortarten und Satzglieder mit Erklärungen, Übungen, Abschlusstest und Lernstatistik.">
+  <style>
+    :root {
+      --ink: #1b1b1b;
+      --muted: #5f5f5f;
+      --accent: #9d1f2f;
+      --accent-dark: #741622;
+      --paper: #fff;
+      --line: #e3e1dd;
+      --line-strong: #cdcac4;
+      --tint: #faf9f8;
+      --radius: 6px;
+      --maxw: 1060px;
+      --shadow: 0 1px 2px rgba(24, 24, 27, .04), 0 10px 26px rgba(24, 24, 27, .07);
+    }
+
+    * { box-sizing: border-box; }
+
+    html { -webkit-text-size-adjust: 100%; }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Segoe UI", Arial, sans-serif;
+      font-size: 1.02rem;
+      line-height: 1.62;
+    }
+
+    img { display: block; max-width: 100%; }
+    a { color: inherit; }
+
+    :focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    .masthead {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    .masthead-inner {
+      width: min(var(--maxw), 100% - 44px);
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 32px;
+      align-items: start;
+      padding: 34px 0 40px;
+    }
+
+    .eyebrow {
+      margin: 0;
+      font-size: .72rem;
+      font-weight: 700;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, .8);
+    }
+
+    .masthead h1 {
+      margin: 24px 0 0;
+      padding-top: 22px;
+      border-top: 1px solid rgba(255, 255, 255, .45);
+      font-size: clamp(2rem, 4.4vw, 3.05rem);
+      line-height: 1.05;
+      letter-spacing: -.022em;
+      font-weight: 700;
+    }
+
+    .masthead h1 .title-detail {
+      display: block;
+      margin-top: 14px;
+      font-size: clamp(.98rem, 1.5vw, 1.18rem);
+      font-weight: 400;
+      letter-spacing: 0;
+      color: rgba(255, 255, 255, .9);
+    }
+
+    .masthead-sub {
+      margin: 20px 0 0;
+      max-width: 50ch;
+      font-size: .96rem;
+      color: rgba(255, 255, 255, .92);
+    }
+
+    .site-logo {
+      width: 88px;
+      height: 88px;
+      padding: 8px;
+      border-radius: 4px;
+      background: #fff;
+      object-fit: contain;
+    }
+
+    main {
+      width: min(var(--maxw), 100% - 44px);
+      margin: 0 auto;
+      padding: 54px 0 64px;
+    }
+
+    .section-kicker {
+      margin: 0 0 8px;
+      font-size: .72rem;
+      font-weight: 700;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    h2 { letter-spacing: -.01em; }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
+    }
+
+    .card {
+      display: grid;
+      grid-template-columns: 158px minmax(0, 1fr);
+      gap: 22px;
+      padding: 20px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: #fff;
+      text-decoration: none;
+      color: inherit;
+      transition: border-color .15s ease, box-shadow .2s ease, transform .2s ease;
+    }
+
+    .card:hover,
+    .card:focus-visible {
+      border-color: var(--accent);
+      box-shadow: var(--shadow);
+      transform: translateY(-2px);
+    }
+
+    .card-cover {
+      width: 100%;
+      aspect-ratio: 1 / 1.414;
+      object-fit: cover;
+      border: 1px solid var(--line);
+      border-radius: 3px;
+      align-self: start;
+    }
+
+    .card-body {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .card-kicker {
+      margin: 2px 0 10px;
+      font-size: .72rem;
+      font-weight: 700;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .card h2 {
+      margin: 0;
+      font-size: 1.62rem;
+      line-height: 1.14;
+      font-weight: 700;
+    }
+
+    .card-meta {
+      margin: 8px 0 0;
+      font-size: .84rem;
+      color: var(--muted);
+    }
+
+    .card p {
+      margin: 10px 0 0;
+      font-size: .94rem;
+      line-height: 1.55;
+      color: #474747;
+    }
+
+    .open {
+      margin-top: auto;
+      padding-top: 18px;
+      font-size: .93rem;
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    .open::after {
+      content: "→";
+      margin-left: 7px;
+    }
+
+    .podcast-feature {
+      margin-top: 46px;
+      padding: 26px 28px;
+      border: 1px solid var(--line);
+      border-left: 3px solid var(--accent);
+      border-radius: var(--radius);
+    }
+
+    .podcast-kicker {
+      margin: 0;
+      font-size: .72rem;
+      font-weight: 700;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .podcast-feature h2 {
+      margin: 8px 0 0;
+      font-size: clamp(1.25rem, 2vw, 1.6rem);
+      line-height: 1.25;
+    }
+
+    .podcast-copy {
+      margin: 10px 0 0;
+      max-width: 68ch;
+      color: #474747;
+      font-size: .95rem;
+    }
+
+    .podcast-player {
+      width: 100%;
+      max-width: 520px;
+      margin-top: 18px;
+    }
+
+    .podcast-benefits {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 22px;
+      margin: 16px 0 0;
+      padding: 0;
+      list-style: none;
+      font-size: .88rem;
+      color: var(--muted);
+    }
+
+    .podcast-benefits li::before {
+      content: "—";
+      margin-right: 7px;
+      color: var(--accent);
+    }
+
+    .podcast-transcript {
+      display: inline-block;
+      margin-top: 16px;
+      font-size: .9rem;
+      font-weight: 650;
+      color: var(--accent-dark);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(157, 31, 47, .35);
+      padding-bottom: 1px;
+    }
+
+    .podcast-transcript:hover { border-bottom-color: var(--accent); }
+
+    .progress-dashboard {
+      margin-top: 46px;
+      padding-top: 34px;
+      border-top: 1px solid var(--line-strong);
+    }
+
+    .dashboard-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .dashboard-kicker {
+      margin: 0 0 8px;
+      font-size: .72rem;
+      font-weight: 700;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .progress-dashboard h2 {
+      margin: 0;
+      font-size: clamp(1.45rem, 2.4vw, 1.85rem);
+    }
+
+    .dashboard-copy {
+      margin: 10px 0 0;
+      max-width: 62ch;
+      color: #474747;
+      font-size: .92rem;
+    }
+
+    .progress-actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .progress-button {
+      min-height: 42px;
+      padding: 9px 20px;
+      border: 1px solid var(--accent);
+      border-radius: 4px;
+      background: var(--accent);
+      color: #fff;
+      font-family: inherit;
+      font-size: .9rem;
+      font-weight: 650;
+      cursor: pointer;
+    }
+
+    .progress-button:hover { background: var(--accent-dark); border-color: var(--accent-dark); }
+
+    .progress-button.secondary {
+      background: #fff;
+      color: var(--accent-dark);
+      border-color: var(--line-strong);
+    }
+
+    .progress-button.secondary:hover { border-color: var(--accent); background: var(--tint); }
+
+    .ring-key {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 26px;
+      margin: 22px 0 0;
+      font-size: .84rem;
+      color: var(--muted);
+    }
+
+    .ring-key span {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .ring-sample {
+      display: inline-block;
+      width: 20px;
+      height: 20px;
+      border-style: solid;
+      border-color: var(--accent);
+      border-radius: 50%;
+      border-width: 5px;
+    }
+
+    .ring-sample.inner {
+      width: 16px;
+      height: 16px;
+      border-width: 3px;
+      opacity: .55;
+    }
+
+    .progress-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+      margin-top: 18px;
+    }
+
+    .progress-panel {
+      --chart-color: #9d1f2f;
+      --chart-inner: #dc8792;
+      padding: 22px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: #fff;
+    }
+
+    .progress-panel h3 {
+      margin: 0 0 16px;
+      font-size: 1.2rem;
+      letter-spacing: -.01em;
+    }
+
+    .ring-summary {
+      display: grid;
+      grid-template-columns: 172px minmax(0, 1fr);
+      align-items: center;
+      gap: 20px;
+    }
+
+    .double-ring {
+      position: relative;
+      width: 172px;
+      height: 172px;
+    }
+
+    .double-ring svg {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+
+    .ring-track,
+    .ring-value {
+      fill: none;
+      transform: rotate(-90deg);
+      transform-origin: 80px 80px;
+    }
+
+    .ring-track { stroke: #ececec; }
+
+    .ring-value {
+      stroke-linecap: round;
+      transition: stroke-dasharray .4s ease;
+    }
+
+    .ring-value.outer { stroke: var(--chart-color); }
+    .ring-value.inner { stroke: var(--chart-inner); }
+
+    .ring-center {
+      position: absolute;
+      inset: 0;
+      display: grid;
+      place-content: center;
+      text-align: center;
+      pointer-events: none;
+    }
+
+    .ring-center strong {
+      color: var(--chart-color);
+      font-size: 1.6rem;
+      line-height: 1;
+    }
+
+    .ring-center span {
+      margin-top: 4px;
+      color: var(--muted);
+      font-size: .72rem;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+
+    .score-legend { display: grid; gap: 10px; }
+
+    .score-line {
+      display: grid;
+      grid-template-columns: 11px 1fr auto;
+      align-items: center;
+      gap: 9px;
+      font-size: .92rem;
+    }
+
+    .score-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--chart-color);
+    }
+
+    .score-dot.inner { background: var(--chart-inner); }
+    .score-line span { color: var(--muted); }
+    .score-line strong { color: var(--ink); }
+
+    .score-meta {
+      margin: -4px 0 0;
+      color: var(--muted);
+      font-size: .84rem;
+      line-height: 1.45;
+    }
+
+    .progress-details {
+      margin-top: 18px;
+      border-top: 1px solid var(--line);
+      padding-top: 14px;
+    }
+
+    .progress-details summary {
+      color: var(--accent-dark);
+      font-weight: 650;
+      font-size: .92rem;
+      cursor: pointer;
+    }
+
+    .breakdown { margin-top: 14px; }
+
+    .breakdown h4 {
+      margin: 0 0 8px;
+      font-size: .78rem;
+      font-weight: 700;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .breakdown-list { display: grid; gap: 7px; }
+
+    .breakdown-row {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 80px auto;
+      align-items: center;
+      gap: 9px;
+      font-size: .84rem;
+    }
+
+    .breakdown-row span:first-child {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .mini-bar {
+      height: 6px;
+      overflow: hidden;
+      border-radius: 999px;
+      background: #ececec;
+    }
+
+    .mini-bar span {
+      display: block;
+      height: 100%;
+      border-radius: inherit;
+      background: var(--chart-color);
+    }
+
+    .breakdown.exercises .mini-bar span { background: var(--chart-inner); }
+
+    .empty-breakdown {
+      margin: 8px 0 0;
+      color: var(--muted);
+      font-size: .84rem;
+    }
+
+    .progress-status {
+      min-height: 22px;
+      margin: 16px 0 0;
+      color: var(--accent-dark);
+      font-size: .88rem;
+      font-weight: 650;
+    }
+
+    .transfer-help {
+      margin-top: 46px;
+      padding: 28px 30px;
+      border: 1px solid var(--line);
+      border-left: 3px solid var(--accent);
+      border-radius: var(--radius);
+      background: var(--tint);
+    }
+
+    .transfer-help h2 {
+      margin: 0 0 8px;
+      font-size: clamp(1.22rem, 2vw, 1.5rem);
+    }
+
+    .transfer-help > p {
+      margin: 0;
+      max-width: 78ch;
+      color: #474747;
+      font-size: .94rem;
+    }
+
+    .transfer-steps {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      margin-top: 20px;
+    }
+
+    .transfer-step {
+      padding: 18px 20px;
+      border: 1px solid var(--line);
+      border-radius: 4px;
+      background: #fff;
+    }
+
+    .transfer-step h3 {
+      margin: 0 0 8px;
+      font-size: 1rem;
+      color: var(--accent-dark);
+    }
+
+    .transfer-step p {
+      margin: 0;
+      font-size: .9rem;
+      line-height: 1.55;
+      color: #474747;
+    }
+
+    .transfer-note {
+      margin-top: 18px !important;
+      color: var(--ink) !important;
+      font-weight: 600;
+    }
+
+    footer {
+      margin-top: 46px;
+      padding-top: 22px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: .84rem;
+      line-height: 1.6;
+    }
+
+    footer span { display: block; }
+    footer span + span { margin-top: 5px; }
+
+    @media (max-width: 900px) {
+      .cards { grid-template-columns: 1fr; }
+      .card { grid-template-columns: 148px minmax(0, 1fr); }
+      .progress-grid { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 680px) {
+      .masthead-inner {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        padding: 26px 0 32px;
+      }
+      .masthead h1 { margin-top: 18px; padding-top: 18px; }
+      .site-logo { width: 66px; height: 66px; padding: 6px; }
+      main { padding: 38px 0 48px; }
+      .card { grid-template-columns: 116px minmax(0, 1fr); gap: 16px; padding: 16px; }
+      .card h2 { font-size: 1.4rem; }
+      .podcast-feature { padding: 22px 18px; }
+      .transfer-help { padding: 22px 18px; }
+      .transfer-steps { grid-template-columns: 1fr; }
+      .ring-summary { grid-template-columns: 1fr; justify-items: start; }
+    }
+
+    @media (max-width: 420px) {
+      .card { grid-template-columns: 1fr; }
+      .card-cover { width: 128px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .card { transition: none; }
+      .card:hover, .card:focus-visible { transform: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div>
+        <p class="eyebrow">Deutsch · Alemannenschule Wutöschingen</p>
+        <h1>Sprachwissen <span class="title-detail">I und II · Phase 8/9/10</span></h1>
+        <p class="masthead-sub">Zwei Lernpakete zur Grammatik: Wortarten und Satzglieder, jeweils mit Erklärung, Übungen und Abschlusstest.</p>
+      </div>
+      <a href="https://asw-wutoeschingen.de" target="_blank" rel="noopener noreferrer" aria-label="Website der Alemannenschule Wutöschingen öffnen">
+        <img class="site-logo" src="assets/asw-logo.png" alt="Logo der Alemannenschule Wutöschingen">
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <p class="section-kicker">Lernpakete</p>
+    <section class="cards" aria-label="Themenauswahl">
+      <a class="card" href="Wortarten-html/index.html">
+        <img class="card-cover" src="assets/cover-wortarten.webp" alt="Titelblatt des Lernpakets Sprachwissen I: Wortarten">
+        <span class="card-body">
+          <span class="card-kicker">Paket I</span>
+          <h2>Wortarten</h2>
+          <span class="card-meta">3 Kapitel · 17 Themen</span>
+          <p>Nomen, Verben, Adjektive, Pronomen und weitere Wortarten erkennen und sicher bestimmen.</p>
+          <span class="open">Lernpaket öffnen</span>
+        </span>
+      </a>
+
+      <a class="card" href="satzglieder-html/index.html">
+        <img class="card-cover" src="assets/cover-satzglieder.webp" alt="Titelblatt des Lernpakets Sprachwissen II: Satzglieder">
+        <span class="card-body">
+          <span class="card-kicker">Paket II</span>
+          <h2>Satzglieder</h2>
+          <span class="card-meta">3 Kapitel · 12 Themen</span>
+          <p>Subjekt, Prädikat, Objekte und adverbiale Bestimmungen untersuchen, dazu Satzarten und Feldermodell.</p>
+          <span class="open">Lernpaket öffnen</span>
+        </span>
+      </a>
+    </section>
+
+    <section class="podcast-feature" aria-labelledby="podcastTitle" aria-describedby="podcastDescription">
+      <p class="podcast-kicker">Lernpodcast · 23:48 Minuten</p>
+      <h2 id="podcastTitle">Sprachwissen kompakt: vom Wort zum Satz</h2>
+      <p class="podcast-copy" id="podcastDescription">Die wichtigsten Regeln zu Wortarten, Verben, Nomen, Satzgliedern, Satzstrukturen und Feldermodell – im Zusammenhang erklärt und mit vielen Beispielen.</p>
+      <audio class="podcast-player" controls preload="metadata" aria-label="Lernpodcast Sprachwissen kompakt abspielen">
+        <source src="podcast/sprachwissen-kompakt.mp3" type="audio/mpeg">
+        Dein Browser kann die Audiodatei nicht abspielen. <a href="podcast/sprachwissen-kompakt.mp3">Podcast herunterladen</a>.
+      </audio>
+      <ul class="podcast-benefits" aria-label="Inhalte des Lernpodcasts">
+        <li>alle 29 Themen im Überblick</li>
+        <li>verständliche Satzbeispiele</li>
+        <li>Schnellcheck am Ende</li>
+      </ul>
+      <a class="podcast-transcript" href="podcast/sprachwissen-kompakt-transkript.md">Vollständiges Transkript öffnen</a>
+    </section>
+
+    <section class="progress-dashboard" aria-labelledby="dashboardTitle">
+      <div class="dashboard-head">
+        <div>
+          <p class="dashboard-kicker">Lernstatistik</p>
+          <h2 id="dashboardTitle">Dein Lernstand</h2>
+          <p class="dashboard-copy">Der äußere Ring zeigt das Ergebnis des Abschlusstests. Der innere Ring zeigt, wie viele der bereits bearbeiteten Übungsaufgaben richtig gelöst wurden.</p>
+        </div>
+        <div class="progress-actions" aria-label="Fortschritt sichern oder wiederherstellen">
+          <button class="progress-button" id="exportProgressBtn" type="button">Export</button>
+          <button class="progress-button secondary" id="importProgressBtn" type="button">Import</button>
+          <input id="importProgressFile" type="file" accept=".json,application/json" hidden>
+        </div>
+      </div>
+
+      <div class="ring-key" aria-label="Legende der Ringdiagramme">
+        <span><i class="ring-sample outer" aria-hidden="true"></i>Äußerer Ring: Abschlusstest</span>
+        <span><i class="ring-sample inner" aria-hidden="true"></i>Innerer Ring: bearbeitete Übungen</span>
+      </div>
+
+      <div class="progress-grid" id="progressCharts"></div>
+      <p class="progress-status" id="progressStatus" aria-live="polite"></p>
+    </section>
+
+    <section class="transfer-help" aria-labelledby="transferHelpTitle">
+      <h2 id="transferHelpTitle">So sicherst du deinen Lernfortschritt</h2>
+      <p>Deine Ergebnisse werden nur in diesem Browser gespeichert. Mit Export kannst du eine Sicherungskopie erstellen und sie später wieder einlesen – auch auf einem anderen Gerät.</p>
+
+      <div class="transfer-steps">
+        <article class="transfer-step">
+          <h3>Export = Fortschritt sichern</h3>
+          <p>Wähle oben Export. Dein Browser lädt eine kleine JSON-Datei herunter. Bewahre sie an einem Ort auf, an dem du sie später wiederfindest.</p>
+        </article>
+        <article class="transfer-step">
+          <h3>Import = Fortschritt wiederherstellen</h3>
+          <p>Wähle oben Import und öffne deine zuvor gesicherte JSON-Datei. Bestätige anschließend, dass die vorhandenen Daten ersetzt werden dürfen.</p>
+        </article>
+      </div>
+
+      <p class="transfer-note">Wichtig: Eine Exportdatei enthält den Lernfortschritt aus beiden Lernpaketen. Beim Import wird der aktuell gespeicherte Fortschritt vollständig ersetzt.</p>
+    </section>
+
+    <footer>
+      <span>Deutsch · Sprachwissen I und II · 8/9/10</span>
+      <span>Autor: Christian Schwend · Alemannenschule Wutöschingen</span>
+      <span>Hinweis: Die Inhalte dieses Lernpakets wurden mit Unterstützung von Künstlicher Intelligenz (KI) erstellt und redaktionell überprüft.</span>
+    </footer>
+  </main>
+  <script>
+    (() => {
+      const STORAGE_KEY = "sprachwissenProgressV1";
+      const EXPORT_FORMAT = "asw-sprachwissen-progress";
+      const PACKAGE_CONFIG = [
+        {
+          id: "wortarten",
+          title: "Wortarten",
+          color: "#9d1f2f",
+          innerColor: "#dc8792",
+          completedKey: "grammatikDone",
+          topicTotal: 17
+        },
+        {
+          id: "satzglieder",
+          title: "Satzglieder",
+          color: "#087b8f",
+          innerColor: "#74bdc9",
+          completedKey: "satzgliederDone",
+          topicTotal: 12
+        }
+      ];
+
+      let storage = { getItem:()=>null, setItem:()=>{}, removeItem:()=>{} };
+      let storageAvailable = false;
+      try {
+        storage = localStorage;
+        const probe = "__sprachwissen_probe__";
+        storage.setItem(probe, "1");
+        storage.removeItem(probe);
+        storageAvailable = true;
+      } catch(e) {}
+
+      const charts = document.getElementById("progressCharts");
+      const status = document.getElementById("progressStatus");
+      const exportButton = document.getElementById("exportProgressBtn");
+      const importButton = document.getElementById("importProgressBtn");
+      const importInput = document.getElementById("importProgressFile");
+
+      function clampNumber(value, maximum = 100000) {
+        const number = Number(value);
+        if (!Number.isFinite(number)) return 0;
+        return Math.max(0, Math.min(maximum, Math.round(number)));
+      }
+
+      function percent(correct, total) {
+        return total > 0 ? Math.round((correct / total) * 100) : 0;
+      }
+
+      function escapeHtml(value) {
+        return String(value)
+          .replaceAll("&", "&amp;")
+          .replaceAll("<", "&lt;")
+          .replaceAll(">", "&gt;")
+          .replaceAll('"', "&quot;")
+          .replaceAll("'", "&#039;");
+      }
+
+      function readJson(key, fallback) {
+        try {
+          const value = JSON.parse(storage.getItem(key) || "null");
+          return value ?? fallback;
+        } catch(e) {
+          return fallback;
+        }
+      }
+
+      function readProgress() {
+        const data = readJson(STORAGE_KEY, { version: 1, packages: {} });
+        if (!data || typeof data !== "object" || Array.isArray(data)) return { version: 1, packages: {} };
+        if (!data.packages || typeof data.packages !== "object" || Array.isArray(data.packages)) data.packages = {};
+        return data;
+      }
+
+      function exerciseTotals(packageData) {
+        const stored = packageData?.exercises?.totals;
+        if (stored && typeof stored === "object") {
+          return {
+            correct: clampNumber(stored.correct),
+            attempted: clampNumber(stored.attempted),
+            total: clampNumber(stored.total)
+          };
+        }
+        return Object.values(packageData?.exercises?.byTopic || {}).reduce((sum, item) => {
+          sum.correct += clampNumber(item.correct);
+          sum.attempted += clampNumber(item.attempted);
+          sum.total += clampNumber(item.total);
+          return sum;
+        }, { correct: 0, attempted: 0, total: 0 });
+      }
+
+      function breakdownMarkup(title, items, type) {
+        if (!items.length) {
+          return `<section class="breakdown ${type}"><h4>${escapeHtml(title)}</h4><p class="empty-breakdown">Noch keine Ergebnisse gespeichert.</p></section>`;
+        }
+        const rows = items.map(item => {
+          const itemPercent = percent(item.correct, item.total);
+          return `
+            <div class="breakdown-row">
+              <span title="${escapeHtml(item.title)}">${escapeHtml(item.title)}</span>
+              <span class="mini-bar" aria-hidden="true"><span style="width:${itemPercent}%"></span></span>
+              <strong>${itemPercent}%</strong>
+            </div>
+          `;
+        }).join("");
+        return `<section class="breakdown ${type}"><h4>${escapeHtml(title)}</h4><div class="breakdown-list">${rows}</div></section>`;
+      }
+
+      function panelMarkup(config, packageData) {
+        const exercises = exerciseTotals(packageData);
+        const finalTest = packageData?.finalTest || {};
+        const finalCorrect = clampNumber(finalTest.correct);
+        const finalTotal = clampNumber(finalTest.total);
+        const finalPercent = percent(finalCorrect, finalTotal);
+        const exercisePercent = percent(exercises.correct, exercises.attempted);
+        const completed = readJson(config.completedKey, []);
+        const completedCount = Array.isArray(completed) ? completed.length : 0;
+        const testSections = Array.isArray(finalTest.sections)
+          ? finalTest.sections.map(item => ({
+              title: String(item.title || "Teilbereich").slice(0, 120),
+              correct: clampNumber(item.correct),
+              total: clampNumber(item.total)
+            }))
+          : [];
+        const exerciseTopics = Object.values(packageData?.exercises?.byTopic || {})
+          .filter(item => clampNumber(item.attempted) > 0)
+          .map(item => ({
+            title: String(item.title || "Übungsbereich").slice(0, 120),
+            correct: clampNumber(item.correct),
+            total: clampNumber(item.attempted)
+          }));
+
+        const testText = finalTotal > 0 ? `${finalCorrect} von ${finalTotal} richtig` : "Noch nicht ausgewertet";
+        const exerciseText = exercises.attempted > 0
+          ? `${exercises.correct} von ${exercises.attempted} richtig`
+          : "Noch keine Übung ausgewertet";
+
+        return `
+          <article class="progress-panel" style="--chart-color:${config.color};--chart-inner:${config.innerColor}">
+            <h3>${escapeHtml(config.title)}</h3>
+            <div class="ring-summary">
+              <div class="double-ring">
+                <svg viewBox="0 0 160 160" role="img" aria-label="${escapeHtml(config.title)}: Abschlusstest ${finalPercent} Prozent, Übungen ${exercisePercent} Prozent">
+                  <circle class="ring-track" cx="80" cy="80" r="62" stroke-width="13"></circle>
+                  <circle class="ring-value outer" cx="80" cy="80" r="62" stroke-width="13" pathLength="100" stroke-dasharray="${finalPercent} ${100 - finalPercent}"></circle>
+                  <circle class="ring-track" cx="80" cy="80" r="44" stroke-width="9"></circle>
+                  <circle class="ring-value inner" cx="80" cy="80" r="44" stroke-width="9" pathLength="100" stroke-dasharray="${exercisePercent} ${100 - exercisePercent}"></circle>
+                </svg>
+                <div class="ring-center"><strong>${finalPercent}%</strong><span>Test</span></div>
+              </div>
+              <div class="score-legend">
+                <div class="score-line"><i class="score-dot" aria-hidden="true"></i><span>Abschlusstest</span><strong>${finalPercent}%</strong></div>
+                <p class="score-meta">${testText}</p>
+                <div class="score-line"><i class="score-dot inner" aria-hidden="true"></i><span>Bearbeitete Übungen</span><strong>${exercisePercent}%</strong></div>
+                <p class="score-meta">${exerciseText}<br>${completedCount} von ${config.topicTotal} Themen abgeschlossen</p>
+              </div>
+            </div>
+            <details class="progress-details">
+              <summary>Ergebnisse nach Teilbereich</summary>
+              ${breakdownMarkup("Abschlusstest", testSections, "tests")}
+              ${breakdownMarkup("Übungsaufgaben", exerciseTopics, "exercises")}
+            </details>
+          </article>
+        `;
+      }
+
+      function renderDashboard() {
+        const data = readProgress();
+        charts.innerHTML = PACKAGE_CONFIG
+          .map(config => panelMarkup(config, data.packages[config.id] || {}))
+          .join("");
+        if (!storageAvailable) {
+          status.textContent = "Der Browser erlaubt momentan keine lokale Fortschrittsspeicherung.";
+        }
+      }
+
+      function sanitizedArray(value) {
+        if (!Array.isArray(value)) return [];
+        return [...new Set(value.filter(item => typeof item === "string").map(item => item.slice(0, 80)))].slice(0, 100);
+      }
+
+      function sanitizeProgress(raw) {
+        if (!raw || typeof raw !== "object" || Array.isArray(raw)) throw new Error("Die Fortschrittsdaten fehlen.");
+        const clean = { version: 1, packages: {}, updatedAt: new Date().toISOString() };
+
+        PACKAGE_CONFIG.forEach(config => {
+          const sourcePackage = raw.packages?.[config.id];
+          if (!sourcePackage || typeof sourcePackage !== "object" || Array.isArray(sourcePackage)) return;
+          const cleanPackage = {};
+          const sourceTopics = sourcePackage.exercises?.byTopic;
+
+          if (sourceTopics && typeof sourceTopics === "object" && !Array.isArray(sourceTopics)) {
+            const byTopic = {};
+            Object.entries(sourceTopics).slice(0, 100).forEach(([id, item]) => {
+              if (!item || typeof item !== "object" || Array.isArray(item)) return;
+              const safeId = String(id).slice(0, 80);
+              if (!/^[a-z0-9_-]+$/i.test(safeId)) return;
+              const attempted = clampNumber(item.attempted, 1000);
+              const total = Math.max(attempted, clampNumber(item.total, 1000));
+              byTopic[safeId] = {
+                title: String(item.title || id).slice(0, 120),
+                correct: Math.min(attempted, clampNumber(item.correct, 1000)),
+                attempted,
+                total,
+                updatedAt: typeof item.updatedAt === "string" ? item.updatedAt.slice(0, 40) : undefined
+              };
+            });
+            const totals = Object.values(byTopic).reduce((sum, item) => {
+              sum.correct += item.correct;
+              sum.attempted += item.attempted;
+              sum.total += item.total;
+              return sum;
+            }, { correct: 0, attempted: 0, total: 0 });
+            cleanPackage.exercises = { byTopic, totals };
+          }
+
+          const sourceTest = sourcePackage.finalTest;
+          if (sourceTest && typeof sourceTest === "object" && !Array.isArray(sourceTest)) {
+            const total = clampNumber(sourceTest.total, 1000);
+            cleanPackage.finalTest = {
+              correct: Math.min(total, clampNumber(sourceTest.correct, 1000)),
+              total,
+              sections: Array.isArray(sourceTest.sections)
+                ? sourceTest.sections.slice(0, 30).map((item, index) => {
+                    const sectionTotal = clampNumber(item?.total, 1000);
+                    return {
+                      id: String(item?.id || `${config.id}-test-${index + 1}`).slice(0, 80),
+                      title: String(item?.title || `Teilbereich ${index + 1}`).slice(0, 120),
+                      correct: Math.min(sectionTotal, clampNumber(item?.correct, 1000)),
+                      total: sectionTotal
+                    };
+                  })
+                : [],
+              evaluatedAt: typeof sourceTest.evaluatedAt === "string" ? sourceTest.evaluatedAt.slice(0, 40) : undefined
+            };
+          }
+
+          clean.packages[config.id] = cleanPackage;
+        });
+
+        return clean;
+      }
+
+      function exportProgress() {
+        if (!storageAvailable) {
+          status.textContent = "Export nicht möglich: Die lokale Speicherung ist blockiert.";
+          return;
+        }
+        const payload = {
+          format: EXPORT_FORMAT,
+          version: 1,
+          exportedAt: new Date().toISOString(),
+          progress: readProgress(),
+          completions: {
+            grammatikDone: sanitizedArray(readJson("grammatikDone", [])),
+            satzgliederDone: sanitizedArray(readJson("satzgliederDone", []))
+          }
+        };
+        const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
+        const url = URL.createObjectURL(blob);
+        const link = document.createElement("a");
+        link.href = url;
+        link.download = `sprachwissen-fortschritt-${new Date().toISOString().slice(0, 10)}.json`;
+        document.body.appendChild(link);
+        link.click();
+        link.remove();
+        window.setTimeout(() => URL.revokeObjectURL(url), 1000);
+        status.textContent = "Fortschritt wurde als JSON-Datei exportiert.";
+      }
+
+      async function importProgress(file) {
+        if (!file) return;
+        if (file.size > 1024 * 1024) throw new Error("Die Importdatei ist größer als 1 MB.");
+        const payload = JSON.parse(await file.text());
+        if (payload?.format !== EXPORT_FORMAT || Number(payload?.version) !== 1) {
+          throw new Error("Die Datei ist kein gültiger Sprachwissen-Fortschrittsexport.");
+        }
+        const progress = sanitizeProgress(payload.progress);
+        const completions = payload.completions || {};
+
+        const confirmed = window.confirm("Vorhandene Fortschrittsdaten werden durch den Import ersetzt. Fortfahren?");
+        if (!confirmed) {
+          status.textContent = "Import wurde abgebrochen.";
+          return;
+        }
+
+        storage.setItem(STORAGE_KEY, JSON.stringify(progress));
+        storage.setItem("grammatikDone", JSON.stringify(sanitizedArray(completions.grammatikDone)));
+        storage.setItem("satzgliederDone", JSON.stringify(sanitizedArray(completions.satzgliederDone)));
+        renderDashboard();
+        status.textContent = "Fortschritt wurde erfolgreich importiert.";
+      }
+
+      exportButton.addEventListener("click", exportProgress);
+      importButton.addEventListener("click", () => importInput.click());
+      importInput.addEventListener("change", async () => {
+        try {
+          await importProgress(importInput.files?.[0]);
+        } catch(error) {
+          status.textContent = `Import fehlgeschlagen: ${error.message}`;
+        } finally {
+          importInput.value = "";
+        }
+      });
+
+      window.addEventListener("pageshow", renderDashboard);
+      window.addEventListener("storage", renderDashboard);
+      document.addEventListener("visibilitychange", () => {
+        if (!document.hidden) renderDashboard();
+      });
+
+      renderDashboard();
+    })();
+  </script>
+</body>
+</html>
